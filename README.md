@@ -1,6 +1,8 @@
 # Parameter-Efficient Low-Light Object Detection via Staged RGB Adaptation
 
-**Farhad Shafiee**, **Heidar Javadi**, **Mohammad Hossein Moattar**\<sup>\*</sup> (\*Corresponding author)  
+**Farhad Shafiee, Heidar Javadi, Mohammad Hossein Moattar**
+
+*Mohammad Hossein Moattar — Corresponding author*  
 *Department of Computer Engineering, Ma.C., Islamic Azad University, Mashhad, Iran*
 
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPLv3-blue.svg)](LICENSE)
