@@ -1,0 +1,9 @@
+{
+  "task_id": "T17",
+  "run_id": "T17_YOLOv8m_Latency_S42_R001",
+  "account": "C",
+  "seed": 42,
+  "protocol_version": "1.0.2",
+  "status": "PASS",
+  "elapsed_seconds": 1180.33
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "T01_Project_Manifest_S42_R001",
+  "task_id": "T01",
+  "experiment": "Project_Manifest",
+  "protocol_version": "1.0.0",
+  "account": "A",
+  "notebook": "T01_Project_Manifest.ipynb",
+  "seed": 42,
+  "start_utc": "2026-12-08T20:05:30.380143+00:00",
+  "end_utc": "2026-12-08T20:06:06.003718+00:00",
+  "elapsed_seconds": 35.624,
+  "gpu_hours": 0.0,
+  "status": "INCOMPLETE",
+  "local_integrity_status": "PASS",
+  "archive_name": "T01_Project_Manifest_S42_R001.zip"
+}

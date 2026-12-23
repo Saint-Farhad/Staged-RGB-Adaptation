@@ -1,0 +1,14 @@
+{
+  "task_id": "T16",
+  "run_id": "T16_YOLOv8m_Head_Only_S123_R001",
+  "account": "A",
+  "seed": 123,
+  "status": "PASS",
+  "protocol_version": "1.0.2",
+  "elapsed_seconds": 2875.333,
+  "timings": {
+    "dataset_integrity_and_preparation_seconds": 1225.937,
+    "official_training_seconds": 1610.641,
+    "fp32_validation_seconds": 35.724
+  }
+}

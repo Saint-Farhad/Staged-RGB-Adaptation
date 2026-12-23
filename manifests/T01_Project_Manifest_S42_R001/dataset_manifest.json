@@ -1,0 +1,46 @@
+{
+  "run_id": "T01_Project_Manifest_S42_R001",
+  "scope": "Structural inventory only; image and annotation contents not read.",
+  "yaml": {
+    "name": "exdark.yaml",
+    "exists": true,
+    "size_bytes": 238,
+    "sha256": "2790f28662bf538415b337a47ef82a83a6141d7798e5756d4114f7536b4ba1ba"
+  },
+  "splits": {
+    "train": {
+      "images": 4331,
+      "labels": 4331,
+      "expected": 4331
+    },
+    "val": {
+      "images": 1237,
+      "labels": 1237,
+      "expected": 1237
+    },
+    "test": {
+      "images": 626,
+      "labels": 626,
+      "expected": 626
+    }
+  },
+  "original_annotations": {
+    "Bicycle": 652,
+    "Boat": 679,
+    "Bottle": 547,
+    "Bus": 527,
+    "Car": 638,
+    "Cat": 735,
+    "Chair": 648,
+    "Cup": 519,
+    "Dog": 801,
+    "Motorbike": 502,
+    "People": 609,
+    "Table": 505
+  },
+  "original_annotation_total": 7362,
+  "prepared_image_total": 6194,
+  "inventory_file_count": 19751,
+  "structure_sha256": "99ffa368f3dbd9cb86382fbcd6512eff28a3a9f33d128d315fe5b2bf2978271e",
+  "structure_hash_definition": "SHA-256 of sorted JSON lines [relative POSIX path, size in bytes]."
+}

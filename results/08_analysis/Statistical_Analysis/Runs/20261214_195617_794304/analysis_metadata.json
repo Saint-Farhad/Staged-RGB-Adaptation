@@ -1,0 +1,90 @@
+{
+  "bootstrap_replicates": 2000,
+  "seed": 42026,
+  "rejected_no_class": 0,
+  "sampling_unit": "image; same draws for all methods",
+  "wilcoxon": "exact two-sided on 3 paired validation seeds; Holm across 2 metrics",
+  "bootstrap": "post hoc supplemental COCO-style AP; primary 12-class mAP50-95 Module minus Head; other comparisons exploratory; not original native Ultralytics AP; conditional on fixed checkpoints and image independence; percentile intervals, not a significance p-value; score ties fixed original order; reject absent classes",
+  "native_test_metrics_not_replaced": true,
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+  "numpy": "2.1.3",
+  "pandas": "2.2.3",
+  "sources": {
+    "Head-Only/run_metadata.json": {
+      "path": "<REPO_ROOT>\\03_Main_Experiments\\T07_Head_Only\\Runs\\T07_YOLOv8m_Head_Only_S42_R002\\run_metadata.json",
+      "sha256": "27a0eebe0df792f6cd24789da626d4c7897fa08219e7b8c67396a2d1a1a0c129"
+    },
+    "Module-Only/run_metadata.json": {
+      "path": "<REPO_ROOT>\\03_Main_Experiments\\T09_Module_Only\\Runs\\T09_YOLOv8m_Module_Only_S42_R003\\run_metadata.json",
+      "sha256": "84a8b63bc5c8e02964bb180772f8f6930cfba940e2afa5cdb32946bc93731716"
+    },
+    "Head-Only/validation_metrics.json": {
+      "path": "<REPO_ROOT>\\03_Main_Experiments\\T07_Head_Only\\Runs\\T07_YOLOv8m_Head_Only_S42_R002\\validation_metrics.json",
+      "sha256": "b97cc4345ffe3542785848faeab5b86354fd66fd41a0d136f04e0616f8090179"
+    },
+    "Module-Only/validation_metrics.json": {
+      "path": "<REPO_ROOT>\\03_Main_Experiments\\T09_Module_Only\\Runs\\T09_YOLOv8m_Module_Only_S42_R003\\validation_metrics.json",
+      "sha256": "9e2cd15393897bcd911c4c34f890a779ed3f0485311640e90d7839825ca21c48"
+    },
+    "Head-123/run_metadata.json": {
+      "path": "<REPO_ROOT>\\04_Ablation_and_Generalization\\T16_Seed_Repeats\\Head_Only\\Runs\\T16_YOLOv8m_Head_Only_S123_R001\\run_metadata.json",
+      "sha256": "246eb8d07c7dc93164072fc8a47bed100ec56505d1f27c0affccb0cfbba2c601"
+    },
+    "Module-123/run_metadata.json": {
+      "path": "<REPO_ROOT>\\04_Ablation_and_Generalization\\T16_Seed_Repeats\\Module_Only\\Runs\\T16_YOLOv8m_Module_Only_S123_R001\\run_metadata.json",
+      "sha256": "0ea5b1d83d380f4ad42f7661ade54ee8fb3b4203dbbea09fd1fd171f9a8ae3ae"
+    },
+    "Head-123/validation_metrics.json": {
+      "path": "<REPO_ROOT>\\04_Ablation_and_Generalization\\T16_Seed_Repeats\\Head_Only\\Runs\\T16_YOLOv8m_Head_Only_S123_R001\\validation_metrics.json",
+      "sha256": "6a55ac16d7a9f0e5c8543c5319a658b05114c767a6d35ca461c96add6cb7134c"
+    },
+    "Module-123/validation_metrics.json": {
+      "path": "<REPO_ROOT>\\04_Ablation_and_Generalization\\T16_Seed_Repeats\\Module_Only\\Runs\\T16_YOLOv8m_Module_Only_S123_R001\\validation_metrics.json",
+      "sha256": "16db8d0ec5fb85dc8007dc829228662f0a99845c1a1079d1c57d4901588f2151"
+    },
+    "Head-2026/run_metadata.json": {
+      "path": "<REPO_ROOT>\\04_Ablation_and_Generalization\\T16_Seed_Repeats\\Head_Only\\Runs\\T16_YOLOv8m_Head_Only_S2026_R001\\run_metadata.json",
+      "sha256": "13f2aa68e954f5f619777ff7ecd73deaed413fff4e3a76f0f558bbb1051a8384"
+    },
+    "Module-2026/run_metadata.json": {
+      "path": "<REPO_ROOT>\\04_Ablation_and_Generalization\\T16_Seed_Repeats\\Module_Only\\Runs\\T16_YOLOv8m_Module_Only_S2026_R001\\run_metadata.json",
+      "sha256": "477c9f2e1f26b4f7818783d8748b17991614c3f0e28148fbb954ae962c11ff59"
+    },
+    "Head-2026/validation_metrics.json": {
+      "path": "<REPO_ROOT>\\04_Ablation_and_Generalization\\T16_Seed_Repeats\\Head_Only\\Runs\\T16_YOLOv8m_Head_Only_S2026_R001\\validation_metrics.json",
+      "sha256": "50778956b3e660f9162fbc46d52b51d93b503d8a120a39d6567b267afb8f8f0e"
+    },
+    "Module-2026/validation_metrics.json": {
+      "path": "<REPO_ROOT>\\04_Ablation_and_Generalization\\T16_Seed_Repeats\\Module_Only\\Runs\\T16_YOLOv8m_Module_Only_S2026_R001\\validation_metrics.json",
+      "sha256": "de4b6e62c2f5aecd46570a10a3f424552295ae504481bed5e1982726caf8071f"
+    },
+    "Test/run_metadata.json": {
+      "path": "<REPO_ROOT>\\05_Efficiency_and_Final_Evaluation\\T21_Final_Evaluation\\ExDark_Test\\Runs\\T21_YOLOv8m_ExDark_Test_S42_R001\\run_metadata.json",
+      "sha256": "8fdb3d066dc1457ba94b689d6439c8e5eba13d4682493df8f7c63d726c23c796"
+    },
+    "Test/ground_truth.json": {
+      "path": "<REPO_ROOT>\\05_Efficiency_and_Final_Evaluation\\T21_Final_Evaluation\\ExDark_Test\\Runs\\T21_YOLOv8m_ExDark_Test_S42_R001\\ground_truth.json",
+      "sha256": "27c6edd396e5ba9efebcdff0c627d9aa9e60a2c8fb10e83d42ea9ab5f20b4e2a"
+    },
+    "Test/shared_ground_truth_coco.json": {
+      "path": "<REPO_ROOT>\\05_Efficiency_and_Final_Evaluation\\T21_Final_Evaluation\\ExDark_Test\\Runs\\T21_YOLOv8m_ExDark_Test_S42_R001\\shared_ground_truth_coco.json",
+      "sha256": "30319f2a1c862c4d48b5b0791313d9482e4e0c7c01fc6795c63273c910605215"
+    },
+    "Test/Head_Only_predictions.json": {
+      "path": "<REPO_ROOT>\\05_Efficiency_and_Final_Evaluation\\T21_Final_Evaluation\\ExDark_Test\\Runs\\T21_YOLOv8m_ExDark_Test_S42_R001\\Head_Only_predictions.json",
+      "sha256": "a174944f12f7fb9e743b6c7ecdd73a36dd71f65575f4ecc2a722c0050a191e76"
+    },
+    "Test/Module_Only_predictions.json": {
+      "path": "<REPO_ROOT>\\05_Efficiency_and_Final_Evaluation\\T21_Final_Evaluation\\ExDark_Test\\Runs\\T21_YOLOv8m_ExDark_Test_S42_R001\\Module_Only_predictions.json",
+      "sha256": "e5d617a5c21bdb2a03b0add7fdf4ad4e8a2f6c4c934110a36c5cdb0985fc99c2"
+    },
+    "Test/Full_predictions.json": {
+      "path": "<REPO_ROOT>\\05_Efficiency_and_Final_Evaluation\\T21_Final_Evaluation\\ExDark_Test\\Runs\\T21_YOLOv8m_ExDark_Test_S42_R001\\Full_predictions.json",
+      "sha256": "0c1f7730a576350382e7c3cb479752aeb0cb2d44254a1f5b703fb83e38f0270c"
+    },
+    "Test/shared_5_class_metrics.csv": {
+      "path": "<REPO_ROOT>\\05_Efficiency_and_Final_Evaluation\\T21_Final_Evaluation\\ExDark_Test\\Runs\\T21_YOLOv8m_ExDark_Test_S42_R001\\shared_5_class_metrics.csv",
+      "sha256": "7ba70a3ea80c69eb4d58b552e5e553dec8fd9f8a94a057e1dec51438899a2e55"
+    }
+  }
+}

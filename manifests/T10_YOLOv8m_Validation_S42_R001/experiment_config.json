@@ -1,0 +1,63 @@
+{
+  "protocol_version": "1.0.2",
+  "seed": 42,
+  "parent_run": "T07_YOLOv8m_Head_Only_S42_R002",
+  "checkpoint_sha256": "912a3609b08494134ff8f60e18ca2c5bc0b77b9caa3539eb4a3481fd86040d4e",
+  "checkpoint_state_sha256": "4ce1136c2dcd09701ce980078eb10112fb9b299ac6e6e878512acaf3e0cd522c",
+  "dataset_sha256": "7bb5673b98fd561f371a835c220393fdd4d3d60c0a68265eeeb3e684c916d0fd",
+  "core_sha256": {
+    "integration.py": "328f6f93b7d1513a85137314fa9722c77fbd772c144e3752f15fd6f72683e0f8",
+    "modules.py": "161bd2c344657b238e94ab5b215e51f73000eb7d4afbdac8e8639c937da307c7"
+  },
+  "settings": {
+    "split": "val",
+    "imgsz": 640,
+    "batch": 8,
+    "device": 0,
+    "quantize": null,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "agnostic_nms": false,
+    "plots": false,
+    "workers": 2
+  },
+  "identity_atol": 1e-06,
+  "prediction_atol": 1e-05,
+  "metric_atol": 1e-05,
+  "state_tolerance": 0,
+  "training": false,
+  "test_evaluation": false,
+  "diagnostics_enabled": false,
+  "identity_reference_validation": {
+    "precision": 0.7855407588141983,
+    "recall": 0.7516798382617238,
+    "mAP50": 0.8248071729013097,
+    "mAP50-95": 0.5482226479991219
+  },
+  "module_reference_validation": {
+    "precision": 0.8133184729608564,
+    "recall": 0.7432277861183171,
+    "mAP50": 0.831461661102245,
+    "mAP50-95": 0.5509408794318023
+  },
+  "module_run": "T09_YOLOv8m_Module_Only_S42_R003",
+  "module_checkpoint_sha256": "7493a66f54659827bb4dbb6ccd9360d9b9bb16355c8ce73b0f99f6b6efb9eef1",
+  "module_state_sha256": "9f8f74620e15f5b0efb6476725c38d7c0335e3b114207a0c40c6dbb68504da9a",
+  "module_epoch": 9,
+  "module_config": {
+    "C": 20,
+    "n_curve_iterations": 4,
+    "epsilon": 0.01,
+    "alpha_min": 0.5,
+    "alpha_max": 1.5,
+    "detail_max": 0.2
+  },
+  "integration_config": {
+    "aux_gain": 0.32,
+    "guard_warmup_frac": 0.2,
+    "guard_start_scale": 0.2,
+    "drive_decay_start_frac": 0.2,
+    "drive_end_scale": 0.35
+  }
+}

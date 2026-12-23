@@ -1,0 +1,250 @@
+{
+  "status": "PASS",
+  "checks": {
+    "environment": {
+      "pass": true,
+      "details": null
+    },
+    "parent_checkpoint_file": {
+      "pass": true,
+      "details": null
+    },
+    "core_integration.py": {
+      "pass": true,
+      "details": null
+    },
+    "core_modules.py": {
+      "pass": true,
+      "details": null
+    },
+    "parent_state": {
+      "pass": true,
+      "details": null
+    },
+    "parent_classes": {
+      "pass": true,
+      "details": null
+    },
+    "parent_state_after_runtime_reset": {
+      "pass": true,
+      "details": null
+    },
+    "initial_identity": {
+      "pass": true,
+      "details": null
+    },
+    "criterion_device": {
+      "pass": true,
+      "details": null
+    },
+    "loss_adapter": {
+      "pass": true,
+      "details": null
+    },
+    "trainer_loss_reporting": {
+      "pass": true,
+      "details": null
+    },
+    "preflight_amp": {
+      "pass": true,
+      "details": null
+    },
+    "preflight_gradients": {
+      "pass": true,
+      "details": 3.761903517611724
+    },
+    "dataset_integrity": {
+      "pass": true,
+      "details": "7bb5673b98fd561f371a835c220393fdd4d3d60c0a68265eeeb3e684c916d0fd"
+    },
+    "dataset_classes": {
+      "pass": true,
+      "details": null
+    },
+    "train_inventory": {
+      "pass": true,
+      "details": null
+    },
+    "val_inventory": {
+      "pass": true,
+      "details": null
+    },
+    "formal_initialization": {
+      "pass": true,
+      "details": null
+    },
+    "training_completion": {
+      "pass": true,
+      "details": null
+    },
+    "selected_checkpoint": {
+      "pass": true,
+      "details": null
+    },
+    "selected_validation_reproduction": {
+      "pass": true,
+      "details": {
+        "precision": 2.3372128010734627e-07,
+        "recall": 1.7194673646026004e-06,
+        "mAP50": 1.6217227916115462e-07,
+        "mAP50-95": 2.4260453146407457e-07
+      }
+    },
+    "parent_file_unchanged": {
+      "pass": true,
+      "details": null
+    },
+    "formal_budget": {
+      "pass": true,
+      "details": null
+    }
+  },
+  "timings": {
+    "dataset_seconds": 490.42,
+    "official_training_seconds": 7120.195
+  },
+  "official": {
+    "initial_module_sha256": "bb60f607cd8004d31052c7bfe19e6f73ce2b46763c18cc1992e853f696702773",
+    "trainable_parameters": 5106,
+    "detector_trainable_parameters": 0,
+    "optimizer_groups": [
+      {
+        "parameters": 4840,
+        "lr": 0.001,
+        "weight_decay": 0.0001
+      },
+      {
+        "parameters": 266,
+        "lr": 0.001,
+        "weight_decay": 0.0
+      }
+    ],
+    "lr": 0.001,
+    "epochs_completed": 11,
+    "best_epoch": 1,
+    "best_val_map50_95": 0.5475642785303937,
+    "history": [
+      {
+        "epoch": 1,
+        "score": 0.5475642785303937,
+        "metrics": {
+          "precision": 0.7963813941779447,
+          "recall": 0.7502411394542191,
+          "mAP50": 0.8230636061341973,
+          "mAP50-95": 0.5475642785303937
+        }
+      },
+      {
+        "epoch": 2,
+        "score": 0.546528574627536,
+        "metrics": {
+          "precision": 0.8144875383433147,
+          "recall": 0.734388443965036,
+          "mAP50": 0.8226353581302873,
+          "mAP50-95": 0.546528574627536
+        }
+      },
+      {
+        "epoch": 3,
+        "score": 0.546175295539425,
+        "metrics": {
+          "precision": 0.8018973260591159,
+          "recall": 0.7472131779127938,
+          "mAP50": 0.8219512356740163,
+          "mAP50-95": 0.546175295539425
+        }
+      },
+      {
+        "epoch": 4,
+        "score": 0.5464697549644282,
+        "metrics": {
+          "precision": 0.8063303658304911,
+          "recall": 0.7434816290136751,
+          "mAP50": 0.8228205359026647,
+          "mAP50-95": 0.5464697549644282
+        }
+      },
+      {
+        "epoch": 5,
+        "score": 0.5469558725809776,
+        "metrics": {
+          "precision": 0.8127285047260094,
+          "recall": 0.7381661293627236,
+          "mAP50": 0.823969515142962,
+          "mAP50-95": 0.5469558725809776
+        }
+      },
+      {
+        "epoch": 6,
+        "score": 0.5461700189641062,
+        "metrics": {
+          "precision": 0.7963488972855336,
+          "recall": 0.7524933171875251,
+          "mAP50": 0.8231381147734012,
+          "mAP50-95": 0.5461700189641062
+        }
+      },
+      {
+        "epoch": 7,
+        "score": 0.5462470834464237,
+        "metrics": {
+          "precision": 0.8071457242047494,
+          "recall": 0.7450696023356241,
+          "mAP50": 0.8237238563314392,
+          "mAP50-95": 0.5462470834464237
+        }
+      },
+      {
+        "epoch": 8,
+        "score": 0.5467368138256258,
+        "metrics": {
+          "precision": 0.804766426170183,
+          "recall": 0.7461901545697494,
+          "mAP50": 0.8235885529907213,
+          "mAP50-95": 0.5467368138256258
+        }
+      },
+      {
+        "epoch": 9,
+        "score": 0.5467248843877092,
+        "metrics": {
+          "precision": 0.8048681128834927,
+          "recall": 0.7460513259357299,
+          "mAP50": 0.8237867740125032,
+          "mAP50-95": 0.5467248843877092
+        }
+      },
+      {
+        "epoch": 10,
+        "score": 0.5464187010622094,
+        "metrics": {
+          "precision": 0.8069758394522303,
+          "recall": 0.7439419676667106,
+          "mAP50": 0.8238309868983217,
+          "mAP50-95": 0.5464187010622094
+        }
+      },
+      {
+        "epoch": 11,
+        "score": 0.547080500167011,
+        "metrics": {
+          "precision": 0.8082444381084354,
+          "recall": 0.7414084486719972,
+          "mAP50": 0.8238623592483069,
+          "mAP50-95": 0.547080500167011
+        }
+      }
+    ],
+    "elapsed_seconds": 7120.195,
+    "detector_parameters_sha256": "f55d6ea94e81cc6fed1f96a706d2def38b983713d2f789902413e4b2a1fb5418",
+    "detector_buffers_sha256": "7a43bed1baa24b93ab080b9a41c3e70da6f33de2747abb42fbe41d3e1f5c40e2",
+    "module_state_sha256": "63a2b38bec12b4e0f0a845413ac393362929f2dd80cf0bce8e2d96f9717c7b0d"
+  },
+  "checkpoint_sha256": "db647af7b45fd383d41dc1b10fdd6980aecf7d0e4d8feeebe719a8d8f839f297",
+  "validation": {
+    "precision": 0.7963816278992248,
+    "recall": 0.7502428589215837,
+    "mAP50": 0.8230634439619181,
+    "mAP50-95": 0.5475640359258622
+  }
+}

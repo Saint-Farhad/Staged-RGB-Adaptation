@@ -1,0 +1,45 @@
+{
+  "provenance_note": "Extracted directly from environment.json across all 34 executed runs and saved Step-3.1 runtime output records (T19_T20_TECHNICAL_VALIDATION_REPORT.md). Untested outside original execution environments.",
+  "gpu_training_and_eval_stack": {
+    "runs_count": 28,
+    "hardware": "NVIDIA Tesla T4",
+    "python": "3.13.16",
+    "cuda": "13.0",
+    "cudnn_runtime_torch": 92700,
+    "cudnn_pip_distribution": "nvidia-cudnn-cu13==9.19.0.56",
+    "packages_pinned": {
+      "torch": "2.11.0+cu130",
+      "torchvision": "0.26.0+cu130",
+      "ultralytics": "8.4.137",
+      "ultralytics-thop": "2.2.5",
+      "ultralytics-platform": "0.2.1",
+      "numpy": "2.1.3",
+      "pycocotools": "2.0.11"
+    },
+    "runtime_assets_downloaded_by_ultralytics": [
+      "Arial.ttf",
+      "yolo26n.pt (AMP check helper only; not scientific detector initialization)"
+    ]
+  },
+  "cpu_manifest_stack": {
+    "runs": [
+      "T01_Project_Manifest_S42_R001",
+      "T02_Dataset_Manifest_S42_R005",
+      "T15_BDD100K_Night_Manifest_S42_R001"
+    ],
+    "python": "3.13.18",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "packages_pinned": {
+      "numpy": "2.1.3",
+      "pycocotools": "2.0.11"
+    }
+  },
+  "additional_notebook_imports_unpinned_in_env_json": [
+    "pandas",
+    "scipy",
+    "matplotlib",
+    "cv2 (opencv-python)",
+    "PIL (pillow)",
+    "yaml (pyyaml)"
+  ]
+}

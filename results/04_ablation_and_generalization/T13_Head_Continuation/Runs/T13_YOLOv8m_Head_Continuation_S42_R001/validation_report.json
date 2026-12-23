@@ -1,0 +1,469 @@
+{
+  "status": "PASS",
+  "mode": "Head-Continuation",
+  "official": {
+    "label": "Official",
+    "lr": 0.0001,
+    "epochs_requested": 40,
+    "official": true,
+    "epochs": [
+      {
+        "epoch": 1,
+        "val_map50_95": 0.54203
+      },
+      {
+        "epoch": 2,
+        "val_map50_95": 0.54192
+      },
+      {
+        "epoch": 3,
+        "val_map50_95": 0.54213
+      },
+      {
+        "epoch": 4,
+        "val_map50_95": 0.53887
+      },
+      {
+        "epoch": 5,
+        "val_map50_95": 0.54132
+      },
+      {
+        "epoch": 6,
+        "val_map50_95": 0.54076
+      },
+      {
+        "epoch": 7,
+        "val_map50_95": 0.53952
+      },
+      {
+        "epoch": 8,
+        "val_map50_95": 0.53541
+      },
+      {
+        "epoch": 9,
+        "val_map50_95": 0.53529
+      },
+      {
+        "epoch": 10,
+        "val_map50_95": 0.53798
+      },
+      {
+        "epoch": 11,
+        "val_map50_95": 0.53883
+      },
+      {
+        "epoch": 12,
+        "val_map50_95": 0.53919
+      },
+      {
+        "epoch": 13,
+        "val_map50_95": 0.53641
+      },
+      {
+        "epoch": 14,
+        "val_map50_95": 0.54158
+      },
+      {
+        "epoch": 15,
+        "val_map50_95": 0.54149
+      },
+      {
+        "epoch": 16,
+        "val_map50_95": 0.53687
+      },
+      {
+        "epoch": 17,
+        "val_map50_95": 0.53882
+      },
+      {
+        "epoch": 18,
+        "val_map50_95": 0.53585
+      },
+      {
+        "epoch": 19,
+        "val_map50_95": 0.53907
+      },
+      {
+        "epoch": 20,
+        "val_map50_95": 0.53618
+      },
+      {
+        "epoch": 21,
+        "val_map50_95": 0.53557
+      },
+      {
+        "epoch": 22,
+        "val_map50_95": 0.53787
+      },
+      {
+        "epoch": 23,
+        "val_map50_95": 0.53531
+      },
+      {
+        "epoch": 24,
+        "val_map50_95": 0.53461
+      },
+      {
+        "epoch": 25,
+        "val_map50_95": 0.5339
+      },
+      {
+        "epoch": 26,
+        "val_map50_95": 0.53511
+      },
+      {
+        "epoch": 27,
+        "val_map50_95": 0.53536
+      },
+      {
+        "epoch": 28,
+        "val_map50_95": 0.53784
+      },
+      {
+        "epoch": 29,
+        "val_map50_95": 0.5361
+      },
+      {
+        "epoch": 30,
+        "val_map50_95": 0.53582
+      },
+      {
+        "epoch": 31,
+        "val_map50_95": 0.53595
+      },
+      {
+        "epoch": 32,
+        "val_map50_95": 0.5358
+      },
+      {
+        "epoch": 33,
+        "val_map50_95": 0.53669
+      },
+      {
+        "epoch": 34,
+        "val_map50_95": 0.53804
+      },
+      {
+        "epoch": 35,
+        "val_map50_95": 0.53668
+      },
+      {
+        "epoch": 36,
+        "val_map50_95": 0.53592
+      },
+      {
+        "epoch": 37,
+        "val_map50_95": 0.53406
+      },
+      {
+        "epoch": 38,
+        "val_map50_95": 0.53673
+      },
+      {
+        "epoch": 39,
+        "val_map50_95": 0.53548
+      },
+      {
+        "epoch": 40,
+        "val_map50_95": 0.53579
+      }
+    ],
+    "initial_sha256": "4ce1136c2dcd09701ce980078eb10112fb9b299ac6e6e878512acaf3e0cd522c",
+    "initial_parameter_sha256": "8be09c0dcf7d4feb6fb57950c5d82530626c81cca7d94299b0155c3798b1b299",
+    "initial_buffer_sha256": "ad6a596a19341bb1dce7ce107b0406c1cfbe16ba7d2b81e1eba006beb59c0596",
+    "trainable_names": [
+      "model.22.cv2.0.0.conv.weight",
+      "model.22.cv2.0.0.bn.weight",
+      "model.22.cv2.0.0.bn.bias",
+      "model.22.cv2.0.1.conv.weight",
+      "model.22.cv2.0.1.bn.weight",
+      "model.22.cv2.0.1.bn.bias",
+      "model.22.cv2.0.2.weight",
+      "model.22.cv2.0.2.bias",
+      "model.22.cv2.1.0.conv.weight",
+      "model.22.cv2.1.0.bn.weight",
+      "model.22.cv2.1.0.bn.bias",
+      "model.22.cv2.1.1.conv.weight",
+      "model.22.cv2.1.1.bn.weight",
+      "model.22.cv2.1.1.bn.bias",
+      "model.22.cv2.1.2.weight",
+      "model.22.cv2.1.2.bias",
+      "model.22.cv2.2.0.conv.weight",
+      "model.22.cv2.2.0.bn.weight",
+      "model.22.cv2.2.0.bn.bias",
+      "model.22.cv2.2.1.conv.weight",
+      "model.22.cv2.2.1.bn.weight",
+      "model.22.cv2.2.1.bn.bias",
+      "model.22.cv2.2.2.weight",
+      "model.22.cv2.2.2.bias",
+      "model.22.cv3.0.0.conv.weight",
+      "model.22.cv3.0.0.bn.weight",
+      "model.22.cv3.0.0.bn.bias",
+      "model.22.cv3.0.1.conv.weight",
+      "model.22.cv3.0.1.bn.weight",
+      "model.22.cv3.0.1.bn.bias",
+      "model.22.cv3.0.2.weight",
+      "model.22.cv3.0.2.bias",
+      "model.22.cv3.1.0.conv.weight",
+      "model.22.cv3.1.0.bn.weight",
+      "model.22.cv3.1.0.bn.bias",
+      "model.22.cv3.1.1.conv.weight",
+      "model.22.cv3.1.1.bn.weight",
+      "model.22.cv3.1.1.bn.bias",
+      "model.22.cv3.1.2.weight",
+      "model.22.cv3.1.2.bias",
+      "model.22.cv3.2.0.conv.weight",
+      "model.22.cv3.2.0.bn.weight",
+      "model.22.cv3.2.0.bn.bias",
+      "model.22.cv3.2.1.conv.weight",
+      "model.22.cv3.2.1.bn.weight",
+      "model.22.cv3.2.1.bn.bias",
+      "model.22.cv3.2.2.weight",
+      "model.22.cv3.2.2.bias"
+    ],
+    "trainable_parameters": 3782628,
+    "total_parameters": 25863268,
+    "frozen_parameter_names": [
+      "model.0.conv.weight",
+      "model.0.bn.weight",
+      "model.0.bn.bias",
+      "model.1.conv.weight",
+      "model.1.bn.weight",
+      "model.1.bn.bias",
+      "model.2.cv1.conv.weight",
+      "model.2.cv1.bn.weight",
+      "model.2.cv1.bn.bias",
+      "model.2.cv2.conv.weight",
+      "model.2.cv2.bn.weight",
+      "model.2.cv2.bn.bias",
+      "model.2.m.0.cv1.conv.weight",
+      "model.2.m.0.cv1.bn.weight",
+      "model.2.m.0.cv1.bn.bias",
+      "model.2.m.0.cv2.conv.weight",
+      "model.2.m.0.cv2.bn.weight",
+      "model.2.m.0.cv2.bn.bias",
+      "model.2.m.1.cv1.conv.weight",
+      "model.2.m.1.cv1.bn.weight",
+      "model.2.m.1.cv1.bn.bias",
+      "model.2.m.1.cv2.conv.weight",
+      "model.2.m.1.cv2.bn.weight",
+      "model.2.m.1.cv2.bn.bias",
+      "model.3.conv.weight",
+      "model.3.bn.weight",
+      "model.3.bn.bias",
+      "model.4.cv1.conv.weight",
+      "model.4.cv1.bn.weight",
+      "model.4.cv1.bn.bias",
+      "model.4.cv2.conv.weight",
+      "model.4.cv2.bn.weight",
+      "model.4.cv2.bn.bias",
+      "model.4.m.0.cv1.conv.weight",
+      "model.4.m.0.cv1.bn.weight",
+      "model.4.m.0.cv1.bn.bias",
+      "model.4.m.0.cv2.conv.weight",
+      "model.4.m.0.cv2.bn.weight",
+      "model.4.m.0.cv2.bn.bias",
+      "model.4.m.1.cv1.conv.weight",
+      "model.4.m.1.cv1.bn.weight",
+      "model.4.m.1.cv1.bn.bias",
+      "model.4.m.1.cv2.conv.weight",
+      "model.4.m.1.cv2.bn.weight",
+      "model.4.m.1.cv2.bn.bias",
+      "model.4.m.2.cv1.conv.weight",
+      "model.4.m.2.cv1.bn.weight",
+      "model.4.m.2.cv1.bn.bias",
+      "model.4.m.2.cv2.conv.weight",
+      "model.4.m.2.cv2.bn.weight",
+      "model.4.m.2.cv2.bn.bias",
+      "model.4.m.3.cv1.conv.weight",
+      "model.4.m.3.cv1.bn.weight",
+      "model.4.m.3.cv1.bn.bias",
+      "model.4.m.3.cv2.conv.weight",
+      "model.4.m.3.cv2.bn.weight",
+      "model.4.m.3.cv2.bn.bias",
+      "model.5.conv.weight",
+      "model.5.bn.weight",
+      "model.5.bn.bias",
+      "model.6.cv1.conv.weight",
+      "model.6.cv1.bn.weight",
+      "model.6.cv1.bn.bias",
+      "model.6.cv2.conv.weight",
+      "model.6.cv2.bn.weight",
+      "model.6.cv2.bn.bias",
+      "model.6.m.0.cv1.conv.weight",
+      "model.6.m.0.cv1.bn.weight",
+      "model.6.m.0.cv1.bn.bias",
+      "model.6.m.0.cv2.conv.weight",
+      "model.6.m.0.cv2.bn.weight",
+      "model.6.m.0.cv2.bn.bias",
+      "model.6.m.1.cv1.conv.weight",
+      "model.6.m.1.cv1.bn.weight",
+      "model.6.m.1.cv1.bn.bias",
+      "model.6.m.1.cv2.conv.weight",
+      "model.6.m.1.cv2.bn.weight",
+      "model.6.m.1.cv2.bn.bias",
+      "model.6.m.2.cv1.conv.weight",
+      "model.6.m.2.cv1.bn.weight",
+      "model.6.m.2.cv1.bn.bias",
+      "model.6.m.2.cv2.conv.weight",
+      "model.6.m.2.cv2.bn.weight",
+      "model.6.m.2.cv2.bn.bias",
+      "model.6.m.3.cv1.conv.weight",
+      "model.6.m.3.cv1.bn.weight",
+      "model.6.m.3.cv1.bn.bias",
+      "model.6.m.3.cv2.conv.weight",
+      "model.6.m.3.cv2.bn.weight",
+      "model.6.m.3.cv2.bn.bias",
+      "model.7.conv.weight",
+      "model.7.bn.weight",
+      "model.7.bn.bias",
+      "model.8.cv1.conv.weight",
+      "model.8.cv1.bn.weight",
+      "model.8.cv1.bn.bias",
+      "model.8.cv2.conv.weight",
+      "model.8.cv2.bn.weight",
+      "model.8.cv2.bn.bias",
+      "model.8.m.0.cv1.conv.weight",
+      "model.8.m.0.cv1.bn.weight",
+      "model.8.m.0.cv1.bn.bias",
+      "model.8.m.0.cv2.conv.weight",
+      "model.8.m.0.cv2.bn.weight",
+      "model.8.m.0.cv2.bn.bias",
+      "model.8.m.1.cv1.conv.weight",
+      "model.8.m.1.cv1.bn.weight",
+      "model.8.m.1.cv1.bn.bias",
+      "model.8.m.1.cv2.conv.weight",
+      "model.8.m.1.cv2.bn.weight",
+      "model.8.m.1.cv2.bn.bias",
+      "model.9.cv1.conv.weight",
+      "model.9.cv1.bn.weight",
+      "model.9.cv1.bn.bias",
+      "model.9.cv2.conv.weight",
+      "model.9.cv2.bn.weight",
+      "model.9.cv2.bn.bias",
+      "model.12.cv1.conv.weight",
+      "model.12.cv1.bn.weight",
+      "model.12.cv1.bn.bias",
+      "model.12.cv2.conv.weight",
+      "model.12.cv2.bn.weight",
+      "model.12.cv2.bn.bias",
+      "model.12.m.0.cv1.conv.weight",
+      "model.12.m.0.cv1.bn.weight",
+      "model.12.m.0.cv1.bn.bias",
+      "model.12.m.0.cv2.conv.weight",
+      "model.12.m.0.cv2.bn.weight",
+      "model.12.m.0.cv2.bn.bias",
+      "model.12.m.1.cv1.conv.weight",
+      "model.12.m.1.cv1.bn.weight",
+      "model.12.m.1.cv1.bn.bias",
+      "model.12.m.1.cv2.conv.weight",
+      "model.12.m.1.cv2.bn.weight",
+      "model.12.m.1.cv2.bn.bias",
+      "model.15.cv1.conv.weight",
+      "model.15.cv1.bn.weight",
+      "model.15.cv1.bn.bias",
+      "model.15.cv2.conv.weight",
+      "model.15.cv2.bn.weight",
+      "model.15.cv2.bn.bias",
+      "model.15.m.0.cv1.conv.weight",
+      "model.15.m.0.cv1.bn.weight",
+      "model.15.m.0.cv1.bn.bias",
+      "model.15.m.0.cv2.conv.weight",
+      "model.15.m.0.cv2.bn.weight",
+      "model.15.m.0.cv2.bn.bias",
+      "model.15.m.1.cv1.conv.weight",
+      "model.15.m.1.cv1.bn.weight",
+      "model.15.m.1.cv1.bn.bias",
+      "model.15.m.1.cv2.conv.weight",
+      "model.15.m.1.cv2.bn.weight",
+      "model.15.m.1.cv2.bn.bias",
+      "model.16.conv.weight",
+      "model.16.bn.weight",
+      "model.16.bn.bias",
+      "model.18.cv1.conv.weight",
+      "model.18.cv1.bn.weight",
+      "model.18.cv1.bn.bias",
+      "model.18.cv2.conv.weight",
+      "model.18.cv2.bn.weight",
+      "model.18.cv2.bn.bias",
+      "model.18.m.0.cv1.conv.weight",
+      "model.18.m.0.cv1.bn.weight",
+      "model.18.m.0.cv1.bn.bias",
+      "model.18.m.0.cv2.conv.weight",
+      "model.18.m.0.cv2.bn.weight",
+      "model.18.m.0.cv2.bn.bias",
+      "model.18.m.1.cv1.conv.weight",
+      "model.18.m.1.cv1.bn.weight",
+      "model.18.m.1.cv1.bn.bias",
+      "model.18.m.1.cv2.conv.weight",
+      "model.18.m.1.cv2.bn.weight",
+      "model.18.m.1.cv2.bn.bias",
+      "model.19.conv.weight",
+      "model.19.bn.weight",
+      "model.19.bn.bias",
+      "model.21.cv1.conv.weight",
+      "model.21.cv1.bn.weight",
+      "model.21.cv1.bn.bias",
+      "model.21.cv2.conv.weight",
+      "model.21.cv2.bn.weight",
+      "model.21.cv2.bn.bias",
+      "model.21.m.0.cv1.conv.weight",
+      "model.21.m.0.cv1.bn.weight",
+      "model.21.m.0.cv1.bn.bias",
+      "model.21.m.0.cv2.conv.weight",
+      "model.21.m.0.cv2.bn.weight",
+      "model.21.m.0.cv2.bn.bias",
+      "model.21.m.1.cv1.conv.weight",
+      "model.21.m.1.cv1.bn.weight",
+      "model.21.m.1.cv1.bn.bias",
+      "model.21.m.1.cv2.conv.weight",
+      "model.21.m.1.cv2.bn.weight",
+      "model.21.m.1.cv2.bn.bias",
+      "model.22.dfl.conv.weight"
+    ],
+    "optimizer_groups": [
+      {
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "parameters": 3779328
+      },
+      {
+        "lr": 0.0001,
+        "weight_decay": 0.0,
+        "parameters": 1536
+      },
+      {
+        "lr": 0.0001,
+        "weight_decay": 0.0,
+        "parameters": 1764
+      }
+    ],
+    "effective_amp": true,
+    "effective_batch": 8,
+    "frozen_parameter_sha256_before": "834a576373389a5052698163cb0b86b8674a645dfa0adcfa52131749c435a970",
+    "frozen_buffer_sha256_before": "40c7e5c4cb8ae047b63a11a9fbe989f94e67c0fe32e7c6f46d63b6541059bc75",
+    "best_epoch": 3,
+    "best_val_map50_95": 0.54213,
+    "elapsed_seconds": 3176.007,
+    "epochs_completed": 40,
+    "frozen_parameter_sha256_after": "834a576373389a5052698163cb0b86b8674a645dfa0adcfa52131749c435a970",
+    "frozen_buffer_sha256_after": "40c7e5c4cb8ae047b63a11a9fbe989f94e67c0fe32e7c6f46d63b6541059bc75",
+    "checkpoint_sha256": "d6868584828a3abbb62afc54d35e0ba47b5b6417ab3a5caef5101d303dd132de",
+    "checkpoint_state_sha256": "8026b76cf7072fcd3364f0b8ea429476cc0a34dd0ace4943340f08623c9d39e2",
+    "frozen_state_verified": true
+  },
+  "comparison_keys": {
+    "initial_sha256": "4ce1136c2dcd09701ce980078eb10112fb9b299ac6e6e878512acaf3e0cd522c",
+    "dataset_sha256": "7bb5673b98fd561f371a835c220393fdd4d3d60c0a68265eeeb3e684c916d0fd",
+    "seed": 42,
+    "epochs_cap": 40,
+    "patience": 0,
+    "weight_sha256": "912a3609b08494134ff8f60e18ca2c5bc0b77b9caa3539eb4a3481fd86040d4e"
+  },
+  "validation": {
+    "precision": 0.792569464396319,
+    "recall": 0.74323976290403,
+    "mAP50": 0.8203373274516195,
+    "mAP50-95": 0.5415833817366881
+  }
+}

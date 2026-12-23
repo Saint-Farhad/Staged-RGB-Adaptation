@@ -1,0 +1,50 @@
+{
+  "args.yaml": {
+    "sha256": "c28c7f2a1a0c8e1b293df6165912b729774504f1eb2e723f6396417f7bf24e6f",
+    "bytes": 1847
+  },
+  "best.pt": {
+    "sha256": "df386d7cc96b932ffee106f1c5622ad150d1e37094c0b7edabd51c4bd76997cd",
+    "bytes": 31179
+  },
+  "comparison.csv": {
+    "sha256": "f76596b1f7256c133ebf1d84cc55c784eeab2885db789d95c7e88f5206bffbe5",
+    "bytes": 310
+  },
+  "environment.json": {
+    "sha256": "fdaf2baffbc30eb4fc08c22ced52ca563964b7d05444c129e459f8996067d236",
+    "bytes": 263
+  },
+  "experiment_config.json": {
+    "sha256": "98ad2df2a88469c52807fd63a8fce464ef30a6e73976ecc0779d04771753e848",
+    "bytes": 3057
+  },
+  "gate_summary.csv": {
+    "sha256": "e7fee4c77fbad8d1a8feaa2d4bbc729ff6d4c0ea3248b3734a94c7227a6802aa",
+    "bytes": 162319
+  },
+  "image_behavior.json": {
+    "sha256": "1e0f0072aef605c4038265a56ad4bdb5ab08f0ee71a7a9fb6f82556da5d6d3c4",
+    "bytes": 813
+  },
+  "per_class_ap.csv": {
+    "sha256": "baa1c1a9cc798cd438186ea7e095839778eca7482d915110eda99127d3ca5efe",
+    "bytes": 578
+  },
+  "results.csv": {
+    "sha256": "5e84595e8d0e01f9d065f6b111b85552226c73f9d1aa48644787e98e87464346",
+    "bytes": 3186
+  },
+  "run_metadata.json": {
+    "sha256": "f981efd4a2381fb15d55288c90ad149f1c38f4e4027398962f408f7b6bde68cf",
+    "bytes": 297
+  },
+  "validation_metrics.json": {
+    "sha256": "9dc71c28453d74cd259efaf90eaea8bed6c98d31beb7576226148d4502d1348f",
+    "bytes": 725
+  },
+  "validation_report.json": {
+    "sha256": "5621b161e69e44b04593d87823c1237adbd24aa234ba772e38f468d54cf884ec",
+    "bytes": 8950
+  }
+}

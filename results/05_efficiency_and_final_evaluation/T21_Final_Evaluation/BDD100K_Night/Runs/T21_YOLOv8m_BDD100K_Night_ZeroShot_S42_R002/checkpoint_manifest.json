@@ -1,0 +1,10 @@
+{
+  "T07_YOLOv8m_Head_Only_S42_R002": {
+    "path": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/research-checkpoints/research-checkpoints/T07_YOLOv8m_Head_Only_S42_R002/best.pt",
+    "sha256": "912a3609b08494134ff8f60e18ca2c5bc0b77b9caa3539eb4a3481fd86040d4e"
+  },
+  "T09_YOLOv8m_Module_Only_S42_R003": {
+    "path": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/research-checkpoints/research-checkpoints/T09_YOLOv8m_Module_Only_S42_R003/best.pt",
+    "sha256": "7493a66f54659827bb4dbb6ccd9360d9b9bb16355c8ce73b0f99f6b6efb9eef1"
+  }
+}

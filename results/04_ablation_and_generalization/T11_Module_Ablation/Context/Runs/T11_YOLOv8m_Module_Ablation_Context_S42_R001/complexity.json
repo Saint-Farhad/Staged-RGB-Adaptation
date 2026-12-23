@@ -1,0 +1,7 @@
+{
+  "full_parameters": 5106,
+  "variant_parameters": 3966,
+  "full_conv_MACs_640": 1650688000,
+  "variant_conv_MACs_640": 1540096000,
+  "scope": "Executed Conv2d MACs only, batch 1, RGB 640x640; excludes activation, interpolation, pooling, elementwise and detector operations. Neutralized branches are not executed; retained functional operations are not counted."
+}

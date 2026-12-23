@@ -1,0 +1,218 @@
+{
+  "status": "PASS",
+  "checks": {
+    "environment": {
+      "pass": true,
+      "details": null
+    },
+    "core_integration.py": {
+      "pass": true,
+      "details": null
+    },
+    "core_modules.py": {
+      "pass": true,
+      "details": null
+    },
+    "shared_evaluator_synthetic": {
+      "pass": true,
+      "details": {
+        "perfect": {
+          "mAP50": 0.9999999999999998,
+          "mAP50-95": 0.9999999999999998,
+          "precision": 1.0,
+          "recall": 1.0,
+          "confidence": 0.5,
+          "iou": 0.5
+        },
+        "false_positive": {
+          "mAP50": 0.9,
+          "mAP50-95": 0.8999999999999998,
+          "precision": 0.9,
+          "recall": 1.0,
+          "confidence": 0.5,
+          "iou": 0.5
+        }
+      }
+    },
+    "manifest_directory": {
+      "pass": true,
+      "details": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/research-checkpoints/research-checkpoints/T15_BDD100K_Night_Manifest_S42_R001/T15_BDD100K_Night_Manifest_S42_R001"
+    },
+    "manifest_exists_target_dataset_manifest.json": {
+      "pass": true,
+      "details": null
+    },
+    "manifest_target_dataset_manifest.json": {
+      "pass": true,
+      "details": null
+    },
+    "manifest_exists_image_manifest.csv": {
+      "pass": true,
+      "details": null
+    },
+    "manifest_image_manifest.csv": {
+      "pass": true,
+      "details": null
+    },
+    "manifest_exists_ground_truth_coco.json": {
+      "pass": true,
+      "details": null
+    },
+    "manifest_ground_truth_coco.json": {
+      "pass": true,
+      "details": null
+    },
+    "manifest_exists_class_mapping.json": {
+      "pass": true,
+      "details": null
+    },
+    "manifest_class_mapping.json": {
+      "pass": true,
+      "details": null
+    },
+    "manifest_exists_evaluation_config.json": {
+      "pass": true,
+      "details": null
+    },
+    "manifest_evaluation_config.json": {
+      "pass": true,
+      "details": null
+    },
+    "manifest_exists_validation_report.json": {
+      "pass": true,
+      "details": null
+    },
+    "manifest_validation_report.json": {
+      "pass": true,
+      "details": null
+    },
+    "manifest_pass": {
+      "pass": true,
+      "details": null
+    },
+    "manifest_label_count": {
+      "pass": true,
+      "details": null
+    },
+    "bdd_source_mount": {
+      "pass": true,
+      "details": [
+        "/kaggle/input/datasets/solesensei/solesensei_bdd100k"
+      ]
+    },
+    "annotation_identity": {
+      "pass": true,
+      "details": {
+        "candidates": [
+          "/kaggle/input/datasets/solesensei/solesensei_bdd100k/bdd100k_labels_release/bdd100k/labels/bdd100k_labels_images_val.json"
+        ],
+        "expected_sha256": "c835be652f0c002897be51e74deedd16a1dcee0b7230f19c0456fba772f694af"
+      }
+    },
+    "bdd_image_root": {
+      "pass": true,
+      "details": [
+        "/kaggle/input/datasets/solesensei/solesensei_bdd100k/bdd100k/bdd100k/images/100k/val"
+      ]
+    },
+    "target_inventory": {
+      "pass": true,
+      "details": null
+    },
+    "target_gt": {
+      "pass": true,
+      "details": null
+    },
+    "file_T07_YOLOv8m_Head_Only_S42_R002": {
+      "pass": true,
+      "details": "912a3609b08494134ff8f60e18ca2c5bc0b77b9caa3539eb4a3481fd86040d4e"
+    },
+    "file_T09_YOLOv8m_Module_Only_S42_R003": {
+      "pass": true,
+      "details": "7493a66f54659827bb4dbb6ccd9360d9b9bb16355c8ce73b0f99f6b6efb9eef1"
+    },
+    "all_target_bytes": {
+      "pass": true,
+      "details": null
+    },
+    "state_T07_YOLOv8m_Head_Only_S42_R002": {
+      "pass": true,
+      "details": null
+    },
+    "classes_T07_YOLOv8m_Head_Only_S42_R002": {
+      "pass": true,
+      "details": null
+    },
+    "Head_Only_coverage": {
+      "pass": true,
+      "details": null
+    },
+    "Head_Only_detector_unchanged": {
+      "pass": true,
+      "details": null
+    },
+    "Head_Only_finite": {
+      "pass": true,
+      "details": null
+    },
+    "Head_Only_identical_inputs": {
+      "pass": true,
+      "details": null
+    },
+    "lineage_T09_YOLOv8m_Module_Only_S42_R003": {
+      "pass": true,
+      "details": null
+    },
+    "format_T09_YOLOv8m_Module_Only_S42_R003": {
+      "pass": true,
+      "details": null
+    },
+    "module_state_T09_YOLOv8m_Module_Only_S42_R003": {
+      "pass": true,
+      "details": null
+    },
+    "Module_Only_coverage": {
+      "pass": true,
+      "details": null
+    },
+    "Module_Only_detector_unchanged": {
+      "pass": true,
+      "details": null
+    },
+    "Module_Only_module_unchanged": {
+      "pass": true,
+      "details": null
+    },
+    "Module_Only_finite": {
+      "pass": true,
+      "details": null
+    },
+    "Module_Only_identical_inputs": {
+      "pass": true,
+      "details": null
+    },
+    "unchanged_file_T07_YOLOv8m_Head_Only_S42_R002": {
+      "pass": true,
+      "details": null
+    },
+    "unchanged_file_T09_YOLOv8m_Module_Only_S42_R003": {
+      "pass": true,
+      "details": null
+    }
+  },
+  "bdd_source": {
+    "annotation_path": "/kaggle/input/datasets/solesensei/solesensei_bdd100k/bdd100k_labels_release/bdd100k/labels/bdd100k_labels_images_val.json",
+    "image_root": "/kaggle/input/datasets/solesensei/solesensei_bdd100k/bdd100k/bdd100k/images/100k/val",
+    "annotation_sha256": "c835be652f0c002897be51e74deedd16a1dcee0b7230f19c0456fba772f694af"
+  },
+  "Head_Only": {
+    "images": 3929,
+    "detector_before": "123c4a8404be2e0e5eded5ce9fda56843993b2df63214d92f694a7ae7c5dd08b",
+    "input_sha256": "22c444fc7c5847ff4936eb34bcb5fc849a0f7e60e7f32296b898b7289db3ad95"
+  },
+  "Module_Only": {
+    "images": 3929,
+    "detector_before": "123c4a8404be2e0e5eded5ce9fda56843993b2df63214d92f694a7ae7c5dd08b",
+    "input_sha256": "22c444fc7c5847ff4936eb34bcb5fc849a0f7e60e7f32296b898b7289db3ad95"
+  }
+}

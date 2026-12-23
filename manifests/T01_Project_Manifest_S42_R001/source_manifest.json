@@ -1,0 +1,47 @@
+{
+  "run_id": "T01_Project_Manifest_S42_R001",
+  "core_files": {
+    "__init__.py": {
+      "name": "__init__.py",
+      "exists": true,
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "diagnostics.py": {
+      "name": "diagnostics.py",
+      "exists": true,
+      "size_bytes": 29672,
+      "sha256": "b60986fe994bd90c6641f1c44cadbb223a8bb1bf173a46e5df9a47d2c490f171"
+    },
+    "integration.py": {
+      "name": "integration.py",
+      "exists": true,
+      "size_bytes": 66088,
+      "sha256": "e39e5afd8bb58edf2a0a9b5fcd63dffd11410b0e1156ae3cae314105286beeba"
+    },
+    "modules.py": {
+      "name": "modules.py",
+      "exists": true,
+      "size_bytes": 14419,
+      "sha256": "161bd2c344657b238e94ab5b215e51f73000eb7d4afbdac8e8639c937da307c7"
+    }
+  },
+  "additional_core_files": [],
+  "weight": {
+    "name": "yolov8m.pt",
+    "exists": true,
+    "size_bytes": 52117635,
+    "sha256": "6c25b0b63b1a433843f06d821a9ac1deb8d5805f74f0f38772c7308c5adc55a5",
+    "declared_origin": "Official Ultralytics GitHub release (researcher-reported)",
+    "release": null,
+    "source_url": null,
+    "reference_sha256": null,
+    "reference_evidence": null
+  },
+  "dataset_yaml": {
+    "name": "exdark.yaml",
+    "exists": true,
+    "size_bytes": 238,
+    "sha256": "2790f28662bf538415b337a47ef82a83a6141d7798e5756d4114f7536b4ba1ba"
+  }
+}

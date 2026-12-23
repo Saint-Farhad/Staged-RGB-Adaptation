@@ -1,0 +1,521 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "environment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source_and_weight_integrity",
+      "pass": true,
+      "detail": {
+        "integration.py": "328f6f93b7d1513a85137314fa9722c77fbd772c144e3752f15fd6f72683e0f8",
+        "modules.py": "161bd2c344657b238e94ab5b215e51f73000eb7d4afbdac8e8639c937da307c7",
+        "yolov8m.pt": "6c25b0b63b1a433843f06d821a9ac1deb8d5805f74f0f38772c7308c5adc55a5"
+      }
+    },
+    {
+      "check": "class_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "diagnostics_fixture_integrity",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "disabled_absent_optimizer_membership",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "disabled_absent_finite",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "disabled_absent_detector_frozen",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "disabled_absent_detector_unchanged",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "disabled_absent_no_import",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "disabled_present_optimizer_membership",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "disabled_present_finite",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "disabled_present_detector_frozen",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "disabled_present_detector_unchanged",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "disabled_present_scientific_equivalence",
+      "pass": true,
+      "detail": {
+        "pre": 0.0,
+        "post": 0.0,
+        "loss": 0.0,
+        "grads": 0.0,
+        "state": 0.0,
+        "scientific_loss_items": 0.0
+      }
+    },
+    {
+      "check": "disabled_present_no_extra_items",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "enabled_present_optimizer_membership",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "enabled_present_finite",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "enabled_present_detector_frozen",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "enabled_present_detector_unchanged",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "enabled_present_scientific_equivalence",
+      "pass": true,
+      "detail": {
+        "pre": 0.0,
+        "post": 0.0,
+        "loss": 0.0,
+        "grads": 0.0,
+        "state": 0.0,
+        "scientific_loss_items": 0.0
+      }
+    },
+    {
+      "check": "active_monitoring_executed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "enabled_absent_optimizer_membership",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "enabled_absent_finite",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "enabled_absent_detector_frozen",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "enabled_absent_detector_unchanged",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "enabled_absent_scientific_equivalence",
+      "pass": true,
+      "detail": {
+        "pre": 0.0,
+        "post": 0.0,
+        "loss": 0.0,
+        "grads": 0.0,
+        "state": 0.0,
+        "scientific_loss_items": 0.0
+      }
+    },
+    {
+      "check": "enabled_absent_no_extra_items",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "enabled_fault_optimizer_membership",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "enabled_fault_finite",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "enabled_fault_detector_frozen",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "enabled_fault_detector_unchanged",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "enabled_fault_scientific_equivalence",
+      "pass": true,
+      "detail": {
+        "pre": 0.0,
+        "post": 0.0,
+        "loss": 0.0,
+        "grads": 0.0,
+        "state": 0.0,
+        "scientific_loss_items": 0.0
+      }
+    },
+    {
+      "check": "enabled_fault_no_extra_items",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "missing_file_fail_soft",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "monitoring_exception_fail_soft",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "explicit_disable_overrides_legacy",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "legacy_opt_in",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "official_class_aware_manual_case",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "official_counts",
+      "pass": true,
+      "detail": {
+        "TP": 1,
+        "FP": 3,
+        "FN": 1,
+        "precision": 0.25,
+        "recall": 0.5
+      }
+    },
+    {
+      "check": "wrong_class_perfect_overlap_rejected",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "official_ap_class_aware",
+      "pass": true,
+      "detail": {
+        "class_ids": [
+          0,
+          1
+        ],
+        "AP50": [
+          0.995,
+          0.0
+        ],
+        "AP50_95": [
+          0.9949999999999999,
+          0.0
+        ]
+      }
+    }
+  ],
+  "official_policy": {
+    "V43_DIAG_ENABLE": "0",
+    "V43_DIAG_BASELINE": "0",
+    "V43_DIAG_SUBSET": "0",
+    "diagnostics_required": false,
+    "official_evaluator": "Ultralytics DetectionValidator",
+    "official_metrics": [
+      "precision",
+      "recall",
+      "mAP50",
+      "mAP50-95",
+      "class-aware AP"
+    ],
+    "excluded": [
+      "diag_TP@*",
+      "diag_FP@*",
+      "diag_FN@*",
+      "baseline_*",
+      "delta_*",
+      "diagnostic per-class AP columns"
+    ],
+    "exclusion_reason": "Subset matching is class-agnostic; extra baseline validation can mutate validator state; official class AP comes directly from evaluator."
+  },
+  "trials": {
+    "disabled_absent": {
+      "loss": 28.90155029296875,
+      "grad_norm": 1.753349236956006,
+      "keys": [
+        "aux_bright",
+        "aux_color",
+        "aux_detail",
+        "aux_gate_bright",
+        "aux_saturation",
+        "aux_struct",
+        "aux_tone_global",
+        "aux_tone_obj",
+        "aux_total",
+        "box_loss",
+        "cls_loss",
+        "corr_gate",
+        "dfl_loss"
+      ],
+      "warnings": [],
+      "log": "",
+      "import_failed": false,
+      "module_loaded": false
+    },
+    "disabled_present": {
+      "loss": 28.90155029296875,
+      "grad_norm": 1.753349236956006,
+      "keys": [
+        "aux_bright",
+        "aux_color",
+        "aux_detail",
+        "aux_gate_bright",
+        "aux_saturation",
+        "aux_struct",
+        "aux_tone_global",
+        "aux_tone_obj",
+        "aux_total",
+        "box_loss",
+        "cls_loss",
+        "corr_gate",
+        "dfl_loss"
+      ],
+      "warnings": [],
+      "log": "",
+      "import_failed": false,
+      "module_loaded": false,
+      "extra_keys": []
+    },
+    "enabled_present": {
+      "loss": 28.90155029296875,
+      "grad_norm": 1.753349236956006,
+      "keys": [
+        "aux_bright",
+        "aux_color",
+        "aux_detail",
+        "aux_gain",
+        "aux_gate_bright",
+        "aux_saturation",
+        "aux_struct",
+        "aux_tone_global",
+        "aux_tone_obj",
+        "aux_total",
+        "aux_total_after_gain",
+        "aux_total_weighted",
+        "aux_weighted_bright",
+        "aux_weighted_color",
+        "aux_weighted_detail",
+        "aux_weighted_gate_bright",
+        "aux_weighted_saturation",
+        "aux_weighted_struct",
+        "aux_weighted_tone_global",
+        "aux_weighted_tone_obj",
+        "box_loss",
+        "cls_loss",
+        "corr_chromaticity_shift",
+        "corr_clip_ratio",
+        "corr_color_drift",
+        "corr_deltaY_bright",
+        "corr_deltaY_dark",
+        "corr_deltaY_mid",
+        "corr_delta_rgb",
+        "corr_delta_y",
+        "corr_detail_energy_ratio",
+        "corr_gate",
+        "corr_gate_p10",
+        "corr_gate_p50",
+        "corr_gate_p90",
+        "corr_gate_p95",
+        "corr_gate_p99",
+        "corr_hue_shift",
+        "corr_residual_y",
+        "corr_saturation_delta",
+        "dfl_loss",
+        "drive_scale",
+        "gate_bright",
+        "gate_dark",
+        "gate_mid",
+        "guard_scale"
+      ],
+      "warnings": [],
+      "log": "",
+      "import_failed": false,
+      "module_loaded": true,
+      "extra_keys": [
+        "aux_gain",
+        "aux_total_after_gain",
+        "aux_total_weighted",
+        "aux_weighted_bright",
+        "aux_weighted_color",
+        "aux_weighted_detail",
+        "aux_weighted_gate_bright",
+        "aux_weighted_saturation",
+        "aux_weighted_struct",
+        "aux_weighted_tone_global",
+        "aux_weighted_tone_obj",
+        "corr_chromaticity_shift",
+        "corr_clip_ratio",
+        "corr_color_drift",
+        "corr_deltaY_bright",
+        "corr_deltaY_dark",
+        "corr_deltaY_mid",
+        "corr_delta_rgb",
+        "corr_delta_y",
+        "corr_detail_energy_ratio",
+        "corr_gate_p10",
+        "corr_gate_p50",
+        "corr_gate_p90",
+        "corr_gate_p95",
+        "corr_gate_p99",
+        "corr_hue_shift",
+        "corr_residual_y",
+        "corr_saturation_delta",
+        "drive_scale",
+        "gate_bright",
+        "gate_dark",
+        "gate_mid",
+        "guard_scale"
+      ]
+    },
+    "enabled_absent": {
+      "loss": 28.90155029296875,
+      "grad_norm": 1.753349236956006,
+      "keys": [
+        "aux_bright",
+        "aux_color",
+        "aux_detail",
+        "aux_gate_bright",
+        "aux_saturation",
+        "aux_struct",
+        "aux_tone_global",
+        "aux_tone_obj",
+        "aux_total",
+        "box_loss",
+        "cls_loss",
+        "corr_gate",
+        "dfl_loss"
+      ],
+      "warnings": [
+        "datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC)."
+      ],
+      "log": "Optional diagnostics unavailable (ImportError(\"cannot import name 'diagnostics' from 'core' (/kaggle/working/t06_8plswctd/core/__init__.py)\")); continuing without it.",
+      "import_failed": true,
+      "module_loaded": false,
+      "extra_keys": []
+    },
+    "enabled_fault": {
+      "loss": 28.90155029296875,
+      "grad_norm": 1.753349236956006,
+      "keys": [
+        "aux_bright",
+        "aux_color",
+        "aux_detail",
+        "aux_gate_bright",
+        "aux_saturation",
+        "aux_struct",
+        "aux_tone_global",
+        "aux_tone_obj",
+        "aux_total",
+        "box_loss",
+        "cls_loss",
+        "corr_gate",
+        "dfl_loss"
+      ],
+      "warnings": [],
+      "log": "V4.3 diagnostics: per-batch diagnostics failed (RuntimeError('controlled monitoring exception')); extra CSV columns disabled for the rest of this run.",
+      "import_failed": false,
+      "module_loaded": true,
+      "extra_keys": []
+    }
+  },
+  "exploratory_batch_indicators": [
+    "aux_gain",
+    "aux_total_after_gain",
+    "aux_total_weighted",
+    "aux_weighted_bright",
+    "aux_weighted_color",
+    "aux_weighted_detail",
+    "aux_weighted_gate_bright",
+    "aux_weighted_saturation",
+    "aux_weighted_struct",
+    "aux_weighted_tone_global",
+    "aux_weighted_tone_obj",
+    "corr_chromaticity_shift",
+    "corr_clip_ratio",
+    "corr_color_drift",
+    "corr_deltaY_bright",
+    "corr_deltaY_dark",
+    "corr_deltaY_mid",
+    "corr_delta_rgb",
+    "corr_delta_y",
+    "corr_detail_energy_ratio",
+    "corr_gate_p10",
+    "corr_gate_p50",
+    "corr_gate_p90",
+    "corr_gate_p95",
+    "corr_gate_p99",
+    "corr_hue_shift",
+    "corr_residual_y",
+    "corr_saturation_delta",
+    "drive_scale",
+    "gate_bright",
+    "gate_dark",
+    "gate_mid",
+    "guard_scale"
+  ],
+  "exploratory_detection_indicators": [
+    "diag_mean_confidence",
+    "diag_detections_per_image",
+    "diag_TP@25/50/75 (geometric only)",
+    "diag_FP@25/50/75 (geometric only)",
+    "diag_FN@25/50/75 (geometric only)"
+  ],
+  "excluded_optional_paths": {
+    "baseline": "disabled; re-enters validator and may overwrite state",
+    "subset": "disabled; class-agnostic matching",
+    "per_class": "disabled; official AP derived directly from evaluator"
+  }
+}

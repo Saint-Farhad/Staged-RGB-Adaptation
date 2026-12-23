@@ -1,0 +1,11 @@
+{
+  "task_id": "T11",
+  "component": "Gate",
+  "run_id": "T11_YOLOv8m_Module_Ablation_Gate_S42_R001",
+  "account": "B",
+  "seed": 42,
+  "status": "PASS",
+  "protocol_version": "1.0.2",
+  "parent_run": "T07_YOLOv8m_Head_Only_S42_R002",
+  "elapsed_seconds": 10092.258
+}

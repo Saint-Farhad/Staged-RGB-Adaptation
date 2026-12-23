@@ -1,0 +1,11 @@
+{
+  "task_id": "T15",
+  "experiment": "YOLO11m_Identity",
+  "run_id": "T15_YOLO11m_Identity_S42_R001",
+  "account": "C",
+  "seed": 42,
+  "status": "PASS",
+  "protocol_version": "1.0.2",
+  "parent_run": "T15_YOLO11m_Head_Only_S42_R001",
+  "elapsed_seconds": 800.573
+}

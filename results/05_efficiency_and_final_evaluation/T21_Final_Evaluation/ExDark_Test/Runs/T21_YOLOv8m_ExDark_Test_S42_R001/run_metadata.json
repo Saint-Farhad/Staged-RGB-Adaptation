@@ -1,0 +1,9 @@
+{
+  "task_id": "T21-A",
+  "run_id": "T21_YOLOv8m_ExDark_Test_S42_R001",
+  "account": "B",
+  "seed": 42,
+  "protocol_version": "1.0.2",
+  "status": "PASS",
+  "elapsed_seconds": 880.424
+}

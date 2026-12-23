@@ -1,0 +1,16 @@
+{
+  "warmup": 50,
+  "timed": 200,
+  "batch": 1,
+  "imgsz": 640,
+  "precision": "FP32",
+  "input_selection": "first 200 lexicographically sorted locked Validation images",
+  "forward": "device-resident input through correction (if any) and detector; synchronized",
+  "end_to_end": "decode, letterbox, transfer, correction, detector, class-aware NMS and CPU detections; excludes file output",
+  "nms": {
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300
+  },
+  "seed": 42
+}

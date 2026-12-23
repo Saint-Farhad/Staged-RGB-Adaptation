@@ -1,0 +1,317 @@
+{
+  "run_id": "T01_Project_Manifest_S42_R001",
+  "local_integrity_status": "PASS",
+  "status": "INCOMPLETE",
+  "checks": [
+    {
+      "check": "core_directory",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/core-code/Core"
+    },
+    {
+      "check": "core_file:__init__.py",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/core-code/Core/__init__.py"
+    },
+    {
+      "check": "core_file:diagnostics.py",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/core-code/Core/diagnostics.py"
+    },
+    {
+      "check": "core_file:integration.py",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/core-code/Core/integration.py"
+    },
+    {
+      "check": "core_file:modules.py",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/core-code/Core/modules.py"
+    },
+    {
+      "check": "dataset_directory",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/lowlight/LowLight_Project/dataset"
+    },
+    {
+      "check": "dataset_yaml",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/lowlight/LowLight_Project/dataset/exdark.yaml"
+    },
+    {
+      "check": "pretrained_weight",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/detector-weights/detector-weights/yolov8m.pt"
+    },
+    {
+      "check": "dataset_directory:images/train",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/lowlight/LowLight_Project/dataset/ExDark/images/train"
+    },
+    {
+      "check": "dataset_directory:labels/train",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/lowlight/LowLight_Project/dataset/ExDark/labels/train"
+    },
+    {
+      "check": "dataset_directory:images/val",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/lowlight/LowLight_Project/dataset/ExDark/images/val"
+    },
+    {
+      "check": "dataset_directory:labels/val",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/lowlight/LowLight_Project/dataset/ExDark/labels/val"
+    },
+    {
+      "check": "dataset_directory:images/test",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/lowlight/LowLight_Project/dataset/ExDark/images/test"
+    },
+    {
+      "check": "dataset_directory:labels/test",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/lowlight/LowLight_Project/dataset/ExDark/labels/test"
+    },
+    {
+      "check": "annotation_directory:Bicycle",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/lowlight/LowLight_Project/dataset/ExDark/annotations/Bicycle"
+    },
+    {
+      "check": "annotation_directory:Boat",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/lowlight/LowLight_Project/dataset/ExDark/annotations/Boat"
+    },
+    {
+      "check": "annotation_directory:Bottle",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/lowlight/LowLight_Project/dataset/ExDark/annotations/Bottle"
+    },
+    {
+      "check": "annotation_directory:Bus",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/lowlight/LowLight_Project/dataset/ExDark/annotations/Bus"
+    },
+    {
+      "check": "annotation_directory:Car",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/lowlight/LowLight_Project/dataset/ExDark/annotations/Car"
+    },
+    {
+      "check": "annotation_directory:Cat",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/lowlight/LowLight_Project/dataset/ExDark/annotations/Cat"
+    },
+    {
+      "check": "annotation_directory:Chair",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/lowlight/LowLight_Project/dataset/ExDark/annotations/Chair"
+    },
+    {
+      "check": "annotation_directory:Cup",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/lowlight/LowLight_Project/dataset/ExDark/annotations/Cup"
+    },
+    {
+      "check": "annotation_directory:Dog",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/lowlight/LowLight_Project/dataset/ExDark/annotations/Dog"
+    },
+    {
+      "check": "annotation_directory:Motorbike",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/lowlight/LowLight_Project/dataset/ExDark/annotations/Motorbike"
+    },
+    {
+      "check": "annotation_directory:People",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/lowlight/LowLight_Project/dataset/ExDark/annotations/People"
+    },
+    {
+      "check": "annotation_directory:Table",
+      "status": "PASS",
+      "detail": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/lowlight/LowLight_Project/dataset/ExDark/annotations/Table"
+    },
+    {
+      "check": "approved_source_sha256:modules.py",
+      "status": "PASS",
+      "detail": {
+        "expected": "161bd2c344657b238e94ab5b215e51f73000eb7d4afbdac8e8639c937da307c7",
+        "observed": "161bd2c344657b238e94ab5b215e51f73000eb7d4afbdac8e8639c937da307c7"
+      }
+    },
+    {
+      "check": "approved_source_sha256:integration.py",
+      "status": "PASS",
+      "detail": {
+        "expected": "e39e5afd8bb58edf2a0a9b5fcd63dffd11410b0e1156ae3cae314105286beeba",
+        "observed": "e39e5afd8bb58edf2a0a9b5fcd63dffd11410b0e1156ae3cae314105286beeba"
+      }
+    },
+    {
+      "check": "upstream_weight_checksum",
+      "status": "INCOMPLETE",
+      "detail": "No trusted reference digest supplied."
+    },
+    {
+      "check": "exact_weight_release",
+      "status": "INCOMPLETE",
+      "detail": {
+        "release": null,
+        "source_url": null
+      }
+    },
+    {
+      "check": "input_version:core-code",
+      "status": "INCOMPLETE",
+      "detail": null
+    },
+    {
+      "check": "input_version:lowlight",
+      "status": "INCOMPLETE",
+      "detail": null
+    },
+    {
+      "check": "input_version:detector-weights",
+      "status": "INCOMPLETE",
+      "detail": null
+    },
+    {
+      "check": "split_counts:train",
+      "status": "PASS",
+      "detail": {
+        "images": 4331,
+        "labels": 4331,
+        "expected": 4331
+      }
+    },
+    {
+      "check": "split_counts:val",
+      "status": "PASS",
+      "detail": {
+        "images": 1237,
+        "labels": 1237,
+        "expected": 1237
+      }
+    },
+    {
+      "check": "split_counts:test",
+      "status": "PASS",
+      "detail": {
+        "images": 626,
+        "labels": 626,
+        "expected": 626
+      }
+    },
+    {
+      "check": "annotation_count:Bicycle",
+      "status": "PASS",
+      "detail": {
+        "expected": 652,
+        "observed": 652
+      }
+    },
+    {
+      "check": "annotation_count:Boat",
+      "status": "PASS",
+      "detail": {
+        "expected": 679,
+        "observed": 679
+      }
+    },
+    {
+      "check": "annotation_count:Bottle",
+      "status": "PASS",
+      "detail": {
+        "expected": 547,
+        "observed": 547
+      }
+    },
+    {
+      "check": "annotation_count:Bus",
+      "status": "PASS",
+      "detail": {
+        "expected": 527,
+        "observed": 527
+      }
+    },
+    {
+      "check": "annotation_count:Car",
+      "status": "PASS",
+      "detail": {
+        "expected": 638,
+        "observed": 638
+      }
+    },
+    {
+      "check": "annotation_count:Cat",
+      "status": "PASS",
+      "detail": {
+        "expected": 735,
+        "observed": 735
+      }
+    },
+    {
+      "check": "annotation_count:Chair",
+      "status": "PASS",
+      "detail": {
+        "expected": 648,
+        "observed": 648
+      }
+    },
+    {
+      "check": "annotation_count:Cup",
+      "status": "PASS",
+      "detail": {
+        "expected": 519,
+        "observed": 519
+      }
+    },
+    {
+      "check": "annotation_count:Dog",
+      "status": "PASS",
+      "detail": {
+        "expected": 801,
+        "observed": 801
+      }
+    },
+    {
+      "check": "annotation_count:Motorbike",
+      "status": "PASS",
+      "detail": {
+        "expected": 502,
+        "observed": 502
+      }
+    },
+    {
+      "check": "annotation_count:People",
+      "status": "PASS",
+      "detail": {
+        "expected": 609,
+        "observed": 609
+      }
+    },
+    {
+      "check": "annotation_count:Table",
+      "status": "PASS",
+      "detail": {
+        "expected": 505,
+        "observed": 505
+      }
+    },
+    {
+      "check": "cross_account_comparison",
+      "status": "INCOMPLETE",
+      "detail": "Compare source, checkpoint, YAML, structure, and environment manifests after both audits."
+    }
+  ],
+  "passed": 43,
+  "failed": 0,
+  "incomplete": 6,
+  "limitations": [
+    "Dataset structure fingerprint is not a content hash.",
+    "Checkpoint deserialization and detector compatibility are outside T01.",
+    "Project acceptance requires cross-account comparison and provenance review."
+  ]
+}

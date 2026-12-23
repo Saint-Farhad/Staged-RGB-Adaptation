@@ -1,0 +1,220 @@
+{
+  "status": "PASS",
+  "checks": {
+    "environment": {
+      "pass": true,
+      "details": null
+    },
+    "parent_checkpoint_file": {
+      "pass": true,
+      "details": null
+    },
+    "core_integration.py": {
+      "pass": true,
+      "details": null
+    },
+    "core_modules.py": {
+      "pass": true,
+      "details": null
+    },
+    "dataset_integrity": {
+      "pass": true,
+      "details": "7bb5673b98fd561f371a835c220393fdd4d3d60c0a68265eeeb3e684c916d0fd"
+    },
+    "dataset_classes": {
+      "pass": true,
+      "details": null
+    },
+    "validation_inventory": {
+      "pass": true,
+      "details": null
+    },
+    "parent_state": {
+      "pass": true,
+      "details": null
+    },
+    "parent_classes": {
+      "pass": true,
+      "details": null
+    },
+    "parent_finite": {
+      "pass": true,
+      "details": null
+    },
+    "loaded_state_preserved": {
+      "pass": true,
+      "details": null
+    },
+    "loaded_head_preserved": {
+      "pass": true,
+      "details": null
+    },
+    "correction_parameters": {
+      "pass": true,
+      "details": null
+    },
+    "detector_frozen": {
+      "pass": true,
+      "details": null
+    },
+    "integrated_forward": {
+      "pass": true,
+      "details": null
+    },
+    "integrated_input_preserved": {
+      "pass": true,
+      "details": null
+    },
+    "integrated_detector_preserved": {
+      "pass": true,
+      "details": null
+    },
+    "yolo_raw_state": {
+      "pass": true,
+      "details": null
+    },
+    "yolo_detector_unchanged": {
+      "pass": true,
+      "details": null
+    },
+    "yolo_validation_coverage": {
+      "pass": true,
+      "details": 1237
+    },
+    "class_coverage_20": {
+      "pass": true,
+      "details": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "yolo_finite_metrics": {
+      "pass": true,
+      "details": null
+    },
+    "identity_raw_state": {
+      "pass": true,
+      "details": null
+    },
+    "identity_detector_unchanged": {
+      "pass": true,
+      "details": null
+    },
+    "identity_validation_coverage": {
+      "pass": true,
+      "details": 1237
+    },
+    "class_coverage_25": {
+      "pass": true,
+      "details": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "identity_finite_metrics": {
+      "pass": true,
+      "details": null
+    },
+    "same_evaluation_inputs": {
+      "pass": true,
+      "details": null
+    },
+    "same_evaluation_detector": {
+      "pass": true,
+      "details": null
+    },
+    "correction_unchanged": {
+      "pass": true,
+      "details": null
+    },
+    "checkpoint_file_unchanged": {
+      "pass": true,
+      "details": null
+    },
+    "prediction_equivalence": {
+      "pass": true,
+      "details": {
+        "images": 1237,
+        "detections": 70783,
+        "max_abs_error": 0.0
+      }
+    },
+    "reference_reproduction": {
+      "pass": true,
+      "details": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mAP50": 0.0,
+        "mAP50-95": 0.0
+      }
+    },
+    "metric_equivalence": {
+      "pass": true,
+      "details": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mAP50": 0.0,
+        "mAP50-95": 0.0
+      }
+    },
+    "class_metric_equivalence": {
+      "pass": true,
+      "details": 0.0
+    }
+  },
+  "timings": {
+    "dataset_seconds": 1350.945
+  },
+  "yolo": {
+    "images": 1237,
+    "max_image_error": 0.0,
+    "detector_state_before": "123c4a8404be2e0e5eded5ce9fda56843993b2df63214d92f694a7ae7c5dd08b",
+    "head_state_before": "f600bb258922d395515d9f3c3dd49272d5905a2d52b20d916968d66a6289d4b2",
+    "input_sha256": "46035977b231ad23b3ea7e1c0719b351241a86cd577a82cb579f6572514f5f62",
+    "detector_state_after": "123c4a8404be2e0e5eded5ce9fda56843993b2df63214d92f694a7ae7c5dd08b",
+    "head_state_after": "f600bb258922d395515d9f3c3dd49272d5905a2d52b20d916968d66a6289d4b2",
+    "elapsed_seconds": 59.344,
+    "metrics": {
+      "precision": 0.7855407588141983,
+      "recall": 0.7516798382617238,
+      "mAP50": 0.8248071729013097,
+      "mAP50-95": 0.5482226479991219
+    }
+  },
+  "identity": {
+    "images": 1237,
+    "max_image_error": 0.0,
+    "detector_state_before": "123c4a8404be2e0e5eded5ce9fda56843993b2df63214d92f694a7ae7c5dd08b",
+    "head_state_before": "f600bb258922d395515d9f3c3dd49272d5905a2d52b20d916968d66a6289d4b2",
+    "input_sha256": "46035977b231ad23b3ea7e1c0719b351241a86cd577a82cb579f6572514f5f62",
+    "detector_state_after": "123c4a8404be2e0e5eded5ce9fda56843993b2df63214d92f694a7ae7c5dd08b",
+    "head_state_after": "f600bb258922d395515d9f3c3dd49272d5905a2d52b20d916968d66a6289d4b2",
+    "elapsed_seconds": 66.056,
+    "metrics": {
+      "precision": 0.7855407588141983,
+      "recall": 0.7516798382617238,
+      "mAP50": 0.8248071729013097,
+      "mAP50-95": 0.5482226479991219
+    }
+  }
+}

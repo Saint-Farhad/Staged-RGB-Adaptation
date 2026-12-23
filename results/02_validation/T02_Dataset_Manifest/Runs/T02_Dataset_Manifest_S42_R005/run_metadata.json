@@ -1,0 +1,15 @@
+{
+  "run_id": "T02_Dataset_Manifest_S42_R005",
+  "task_id": "T02",
+  "account": "A",
+  "protocol_version": "1.0.1",
+  "seed": 42,
+  "start_utc": "2026-12-09T10:21:29.649006+00:00",
+  "end_utc": "2026-12-09T10:35:34.013667+00:00",
+  "elapsed_seconds": 844.365,
+  "gpu_hours": 0.0,
+  "local_status": "PASS",
+  "status": "PASS",
+  "task_status": "PENDING_CROSS_ACCOUNT_COMPARISON",
+  "archive_name": "T02_Dataset_Manifest_S42_R005.zip"
+}

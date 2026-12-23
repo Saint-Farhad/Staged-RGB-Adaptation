@@ -1,0 +1,30 @@
+{
+  "checkpoint_manifest.json": {
+    "sha256": "9e60cd173e1b8eff7066b121da299535a109c68de7cbd5859148d1b322cb5aae",
+    "bytes": 521
+  },
+  "complexity.csv": {
+    "sha256": "11bac1431476954b35a9714f7f88d20d110141f6ad105ede12c7feb2090f0244",
+    "bytes": 666
+  },
+  "environment.json": {
+    "sha256": "46b7cf681fdb551bb5fbdf52628a9c21829899c0a591312168d815234b653e33",
+    "bytes": 201
+  },
+  "experiment_config.json": {
+    "sha256": "a2cf0da1c92ceacec0b92b6e475a405ddafed70dcabc26be646c8e0184eb5d2b",
+    "bytes": 421
+  },
+  "operator_coverage.csv": {
+    "sha256": "947df0d95b28869b1ca4c2ddb5698c4994b8b7cf7d036b3120fca8ac8c3c2a1b",
+    "bytes": 4950
+  },
+  "run_metadata.json": {
+    "sha256": "cacb5af490afbbe589d523c38b6cc3289f77427a7addeb41453d8d30024aa27c",
+    "bytes": 180
+  },
+  "validation_report.json": {
+    "sha256": "01cd049d6d4a1d7087ebb1033262cea6e6c2478a3f96b5aa9e700862f50e9041",
+    "bytes": 1854
+  }
+}

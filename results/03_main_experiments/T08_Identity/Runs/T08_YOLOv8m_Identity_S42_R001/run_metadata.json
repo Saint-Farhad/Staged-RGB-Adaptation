@@ -1,0 +1,10 @@
+{
+  "task_id": "T08",
+  "run_id": "T08_YOLOv8m_Identity_S42_R001",
+  "account": "B",
+  "seed": 42,
+  "status": "PASS",
+  "protocol_version": "1.0.1",
+  "parent_run": "T07_YOLOv8m_Head_Only_S42_R002",
+  "elapsed_seconds": 1485.471
+}

@@ -1,0 +1,60 @@
+{
+  "split": "official BDD100K validation night",
+  "settings": {
+    "imgsz": 640,
+    "batch": 8,
+    "device": 0,
+    "quantize": null,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "agnostic_nms": false,
+    "plots": false,
+    "workers": 2
+  },
+  "seed": 42,
+  "final_evaluation_approved": true,
+  "shared_pr_confidence": 0.397,
+  "shared_pr_lock": {
+    "source": "T10_YOLOv8m_Validation_S42_R001/predictions.json",
+    "sha256": "19d517f5687e4adae945506471fb120e0361d131467e157473ba361f450bad25",
+    "images": 1237,
+    "reference": "Identity (Head-Only)",
+    "classes": [
+      0,
+      3,
+      4,
+      9,
+      10
+    ],
+    "grid": "0.001 to 1.000 inclusive, step 0.001; lowest threshold on exact tie",
+    "iou": 0.5,
+    "matching": "class-aware score-descending greedy one-to-one; max 300 detections per class/image; no crowd in ExDark",
+    "objective": "harmonic mean of macro precision and macro recall",
+    "confidence": 0.397,
+    "precision": 0.8767618165280876,
+    "recall": 0.7977186719767023,
+    "f1": 0.8353746451177791,
+    "positives": {
+      "0": 192,
+      "3": 131,
+      "4": 501,
+      "9": 169,
+      "10": 1200
+    }
+  },
+  "shared_pr_aggregation": "macro across five classes; score >= confidence; IoU 0.50; class-aware COCO matching; crowd ignored; zero predictions imply precision 0",
+  "shared_pr_iou": 0.5,
+  "shared_evaluator": "pycocotools 2.0.11, maxDets [1,10,300], class-aware, area all",
+  "training": false,
+  "adaptation": false,
+  "ignore": "Rider as People crowd; original T15 COCO GT",
+  "manifest_sha256": {
+    "target_dataset_manifest.json": "3c544836bc1c9c22e565f9b213c03a049bbc511121f455cdb705a02f1683021b",
+    "image_manifest.csv": "762dc1a4ab9ad9de4b436e2276780dd296dd4c5dfc4b5b7ca229f40584ad9e5b",
+    "ground_truth_coco.json": "4b788ea135011e265386f2827ad50d9383b128bc5eeb8e803aeb9bc77602429b",
+    "class_mapping.json": "f78adbb584f27dc7f9bbc984478ad27abbe274189cedd3adb130d4ee5b31cfcf",
+    "evaluation_config.json": "ae5874f46530633aa432a1a1a054baaac933912e38f15af29ab521c8a2a33051",
+    "validation_report.json": "a7dcdc5dca9689d6272d68e6131777831c8db6c71ea7ed656ef2c13b566631d3"
+  }
+}

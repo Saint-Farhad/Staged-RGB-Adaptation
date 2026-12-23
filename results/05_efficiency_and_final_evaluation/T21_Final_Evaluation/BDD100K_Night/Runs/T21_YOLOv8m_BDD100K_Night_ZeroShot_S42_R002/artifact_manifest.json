@@ -1,0 +1,70 @@
+{
+  "Head_Only_predictions.json": {
+    "sha256": "05ceb25f5e6eaece1e56707e099c4409e925c27330bbfb66a2811130b40de16e",
+    "bytes": 66456729
+  },
+  "Head_Only_shared_per_class.csv": {
+    "sha256": "d8b2508e32fa4b89f57b6e540e653c9020a7112b18604cc656d6525662367057",
+    "bytes": 500
+  },
+  "Head_Only_shared_predictions_coco.json": {
+    "sha256": "27035b9ee004a167918f920898bc19a01a950d182e10f843825926aa43c02990",
+    "bytes": 200615756
+  },
+  "Module_Only_predictions.json": {
+    "sha256": "b7f61ee5109363cdad0a088f3840525f8ce08293d440c0d84add2a13a02f39fa",
+    "bytes": 74787604
+  },
+  "Module_Only_shared_per_class.csv": {
+    "sha256": "c7b7cceefc20455ea7e234322fd6b654e7e3e6d6c77b6d6b96ca95c0c8abcea5",
+    "bytes": 529
+  },
+  "Module_Only_shared_predictions_coco.json": {
+    "sha256": "b483afdda68eb7bebdfd7fde6613bb24e82e1adac49e12dac5ce23469f4a7c3f",
+    "bytes": 225058127
+  },
+  "checkpoint_manifest.json": {
+    "sha256": "a45ff941b5c61939d09feb73cf1fa8e4547db591d9532edd4dd9de80297a7f1e",
+    "bytes": 521
+  },
+  "class_mapping.json": {
+    "sha256": "f78adbb584f27dc7f9bbc984478ad27abbe274189cedd3adb130d4ee5b31cfcf",
+    "bytes": 965
+  },
+  "cross_dataset_results.csv": {
+    "sha256": "1412db36dfbb1fd84be101567a6994adf87ee316ee2ab79ab92b7f8d55d3d2b1",
+    "bytes": 247
+  },
+  "environment.json": {
+    "sha256": "46b7cf681fdb551bb5fbdf52628a9c21829899c0a591312168d815234b653e33",
+    "bytes": 201
+  },
+  "evaluation_config.json": {
+    "sha256": "ae5874f46530633aa432a1a1a054baaac933912e38f15af29ab521c8a2a33051",
+    "bytes": 1046
+  },
+  "experiment_config.json": {
+    "sha256": "8c0f634ced1de87fcd2a743a17f327806da784affd6b9057760017c3f07ecddb",
+    "bytes": 2168
+  },
+  "ground_truth_coco.json": {
+    "sha256": "4b788ea135011e265386f2827ad50d9383b128bc5eeb8e803aeb9bc77602429b",
+    "bytes": 11518866
+  },
+  "image_manifest.csv": {
+    "sha256": "762dc1a4ab9ad9de4b436e2276780dd296dd4c5dfc4b5b7ca229f40584ad9e5b",
+    "bytes": 417342
+  },
+  "run_metadata.json": {
+    "sha256": "37b3c53fc5e4c1b2f56947ae587bf9482bb20e02bdf485d5102db99ab4721478",
+    "bytes": 197
+  },
+  "target_dataset_manifest.json": {
+    "sha256": "3c544836bc1c9c22e565f9b213c03a049bbc511121f455cdb705a02f1683021b",
+    "bytes": 1341
+  },
+  "validation_report.json": {
+    "sha256": "c154c895db0fcc8b51679cd8cb286e5e1c151a4a0785afc27c98371168c3be0a",
+    "bytes": 5721
+  }
+}

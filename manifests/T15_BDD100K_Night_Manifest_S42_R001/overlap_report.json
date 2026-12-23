@@ -1,0 +1,7 @@
+{
+  "exdark_images_screened": 6177,
+  "target_images_screened": 3929,
+  "exact_matches": [],
+  "near_candidates": [],
+  "method": "SHA256 exact bytes; dual 64-bit dHash/aHash Hamming <=4 each; heuristic, not exhaustive under cropping or transformation; candidates require review before target inference"
+}

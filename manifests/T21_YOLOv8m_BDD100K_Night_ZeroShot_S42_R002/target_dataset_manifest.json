@@ -1,0 +1,29 @@
+{
+  "source": "https://www.kaggle.com/datasets/solesensei/solesensei_bdd100k",
+  "release": "Legacy BDD100K labels release; mirror bytes recorded, independent official-byte equivalence not established",
+  "official_source": "https://github.com/bdd100k/bdd100k/blob/master/doc/source/download.rst",
+  "license_reference": "https://github.com/bdd100k/bdd100k/blob/master/doc/source/license.rst",
+  "redistribution": "No source images redistributed; retain original dataset attribution and comply with upstream license before sharing.",
+  "annotation_sha256": "c835be652f0c002897be51e74deedd16a1dcee0b7230f19c0456fba772f694af",
+  "split": "100k/val",
+  "selection": "attributes.timeofday == night; all eligible images",
+  "image_count": 3929,
+  "category_counts": {
+    "car": 35927,
+    "traffic sign": 12841,
+    "traffic light": 11873,
+    "person": 2843,
+    "motor": 96,
+    "bus": 302,
+    "truck": 747,
+    "bike": 191,
+    "rider": 125,
+    "train": 6
+  },
+  "positive_shared_boxes": 39359,
+  "ignore_boxes": 125,
+  "images_without_positive_shared_boxes": 54,
+  "image_manifest_sha256": "762dc1a4ab9ad9de4b436e2276780dd296dd4c5dfc4b5b7ca229f40584ad9e5b",
+  "ground_truth_sha256": "4b788ea135011e265386f2827ad50d9383b128bc5eeb8e803aeb9bc77602429b",
+  "exdark_sha256": "7bb5673b98fd561f371a835c220393fdd4d3d60c0a68265eeeb3e684c916d0fd"
+}

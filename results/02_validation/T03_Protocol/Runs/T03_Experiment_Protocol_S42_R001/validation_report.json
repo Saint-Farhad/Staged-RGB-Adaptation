@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "error": null,
+  "trial_statuses": {
+    "Full_LR_0.001": "PASS",
+    "Full_LR_0.0003": "PASS",
+    "Full_LR_0.0001": "PASS",
+    "Full_Duration": "PASS"
+  },
+  "formal_training_authorized": false
+}

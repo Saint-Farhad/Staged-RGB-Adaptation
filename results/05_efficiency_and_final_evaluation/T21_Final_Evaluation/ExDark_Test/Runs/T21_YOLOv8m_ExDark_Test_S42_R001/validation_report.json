@@ -1,0 +1,283 @@
+{
+  "status": "PASS",
+  "checks": {
+    "environment": {
+      "pass": true,
+      "details": null
+    },
+    "core_integration.py": {
+      "pass": true,
+      "details": null
+    },
+    "core_modules.py": {
+      "pass": true,
+      "details": null
+    },
+    "shared_evaluator_synthetic": {
+      "pass": true,
+      "details": {
+        "perfect": {
+          "mAP50": 0.9999999999999998,
+          "mAP50-95": 0.9999999999999998,
+          "precision": 1.0,
+          "recall": 1.0,
+          "confidence": 0.5,
+          "iou": 0.5
+        },
+        "false_positive": {
+          "mAP50": 0.9,
+          "mAP50-95": 0.8999999999999998,
+          "precision": 0.9,
+          "recall": 1.0,
+          "confidence": 0.5,
+          "iou": 0.5
+        }
+      }
+    },
+    "dataset_integrity": {
+      "pass": true,
+      "details": "7bb5673b98fd561f371a835c220393fdd4d3d60c0a68265eeeb3e684c916d0fd"
+    },
+    "dataset_classes": {
+      "pass": true,
+      "details": null
+    },
+    "inventory_test": {
+      "pass": true,
+      "details": null
+    },
+    "file_T07_YOLOv8m_Head_Only_S42_R002": {
+      "pass": true,
+      "details": "912a3609b08494134ff8f60e18ca2c5bc0b77b9caa3539eb4a3481fd86040d4e"
+    },
+    "file_T09_YOLOv8m_Module_Only_S42_R003": {
+      "pass": true,
+      "details": "7493a66f54659827bb4dbb6ccd9360d9b9bb16355c8ce73b0f99f6b6efb9eef1"
+    },
+    "file_T07_YOLOv8m_Full_Finetuning_S42_R002": {
+      "pass": true,
+      "details": "69775f6e41b4ce3a3a6dcdc5593f3ffefc8034ffd0d17fbe689c28dabc4f3f10"
+    },
+    "file_T13_YOLOv8m_Head_Continuation_S42_R001": {
+      "pass": true,
+      "details": "d6868584828a3abbb62afc54d35e0ba47b5b6417ab3a5caef5101d303dd132de"
+    },
+    "file_T14_YOLOv8m_Hybrid_S42_R002": {
+      "pass": true,
+      "details": "28ffa1c5b67835a9ddd90aef095a5cec51266c6c07122b0b751318560d865030"
+    },
+    "state_T07_YOLOv8m_Full_Finetuning_S42_R002": {
+      "pass": true,
+      "details": null
+    },
+    "classes_T07_YOLOv8m_Full_Finetuning_S42_R002": {
+      "pass": true,
+      "details": null
+    },
+    "Full_coverage": {
+      "pass": true,
+      "details": null
+    },
+    "Full_detector_unchanged": {
+      "pass": true,
+      "details": null
+    },
+    "Full_finite": {
+      "pass": true,
+      "details": null
+    },
+    "Full_12_classes": {
+      "pass": true,
+      "details": null
+    },
+    "Full_identical_inputs": {
+      "pass": true,
+      "details": null
+    },
+    "state_T07_YOLOv8m_Head_Only_S42_R002": {
+      "pass": true,
+      "details": null
+    },
+    "classes_T07_YOLOv8m_Head_Only_S42_R002": {
+      "pass": true,
+      "details": null
+    },
+    "Head_Only_coverage": {
+      "pass": true,
+      "details": null
+    },
+    "Head_Only_detector_unchanged": {
+      "pass": true,
+      "details": null
+    },
+    "Head_Only_finite": {
+      "pass": true,
+      "details": null
+    },
+    "Head_Only_12_classes": {
+      "pass": true,
+      "details": null
+    },
+    "Head_Only_identical_inputs": {
+      "pass": true,
+      "details": null
+    },
+    "lineage_T09_YOLOv8m_Module_Only_S42_R003": {
+      "pass": true,
+      "details": null
+    },
+    "format_T09_YOLOv8m_Module_Only_S42_R003": {
+      "pass": true,
+      "details": null
+    },
+    "module_state_T09_YOLOv8m_Module_Only_S42_R003": {
+      "pass": true,
+      "details": null
+    },
+    "Module_Only_coverage": {
+      "pass": true,
+      "details": null
+    },
+    "Module_Only_detector_unchanged": {
+      "pass": true,
+      "details": null
+    },
+    "Module_Only_module_unchanged": {
+      "pass": true,
+      "details": null
+    },
+    "Module_Only_finite": {
+      "pass": true,
+      "details": null
+    },
+    "Module_Only_12_classes": {
+      "pass": true,
+      "details": null
+    },
+    "Module_Only_identical_inputs": {
+      "pass": true,
+      "details": null
+    },
+    "state_T13_YOLOv8m_Head_Continuation_S42_R001": {
+      "pass": true,
+      "details": null
+    },
+    "classes_T13_YOLOv8m_Head_Continuation_S42_R001": {
+      "pass": true,
+      "details": null
+    },
+    "Head_Continuation_coverage": {
+      "pass": true,
+      "details": null
+    },
+    "Head_Continuation_detector_unchanged": {
+      "pass": true,
+      "details": null
+    },
+    "Head_Continuation_finite": {
+      "pass": true,
+      "details": null
+    },
+    "Head_Continuation_12_classes": {
+      "pass": true,
+      "details": null
+    },
+    "Head_Continuation_identical_inputs": {
+      "pass": true,
+      "details": null
+    },
+    "lineage_T14_YOLOv8m_Hybrid_S42_R002": {
+      "pass": true,
+      "details": null
+    },
+    "format_T14_YOLOv8m_Hybrid_S42_R002": {
+      "pass": true,
+      "details": null
+    },
+    "module_state_T14_YOLOv8m_Hybrid_S42_R002": {
+      "pass": true,
+      "details": null
+    },
+    "hybrid_head_state": {
+      "pass": true,
+      "details": null
+    },
+    "hybrid_head_restored": {
+      "pass": true,
+      "details": null
+    },
+    "hybrid_finite": {
+      "pass": true,
+      "details": null
+    },
+    "Hybrid_coverage": {
+      "pass": true,
+      "details": null
+    },
+    "Hybrid_detector_unchanged": {
+      "pass": true,
+      "details": null
+    },
+    "Hybrid_module_unchanged": {
+      "pass": true,
+      "details": null
+    },
+    "Hybrid_finite": {
+      "pass": true,
+      "details": null
+    },
+    "Hybrid_12_classes": {
+      "pass": true,
+      "details": null
+    },
+    "Hybrid_identical_inputs": {
+      "pass": true,
+      "details": null
+    },
+    "unchanged_file_T07_YOLOv8m_Head_Only_S42_R002": {
+      "pass": true,
+      "details": null
+    },
+    "unchanged_file_T09_YOLOv8m_Module_Only_S42_R003": {
+      "pass": true,
+      "details": null
+    },
+    "unchanged_file_T07_YOLOv8m_Full_Finetuning_S42_R002": {
+      "pass": true,
+      "details": null
+    },
+    "unchanged_file_T13_YOLOv8m_Head_Continuation_S42_R001": {
+      "pass": true,
+      "details": null
+    },
+    "unchanged_file_T14_YOLOv8m_Hybrid_S42_R002": {
+      "pass": true,
+      "details": null
+    }
+  },
+  "Full": {
+    "images": 626,
+    "detector_before": "ec7025f21ee67cc11278373dcffecc5ead77ec0f478300d8fdb676ab45ce0b7d",
+    "input_sha256": "77c6a3886976279a21aadaa34523bc0b86af0f2ff276005d206cd31c1d26a745"
+  },
+  "Head_Only": {
+    "images": 626,
+    "detector_before": "123c4a8404be2e0e5eded5ce9fda56843993b2df63214d92f694a7ae7c5dd08b",
+    "input_sha256": "77c6a3886976279a21aadaa34523bc0b86af0f2ff276005d206cd31c1d26a745"
+  },
+  "Module_Only": {
+    "images": 626,
+    "detector_before": "123c4a8404be2e0e5eded5ce9fda56843993b2df63214d92f694a7ae7c5dd08b",
+    "input_sha256": "77c6a3886976279a21aadaa34523bc0b86af0f2ff276005d206cd31c1d26a745"
+  },
+  "Head_Continuation": {
+    "images": 626,
+    "detector_before": "07056100882562a529fe3944b4593d0b433e3027ce7e0c9670e288e55e642393",
+    "input_sha256": "77c6a3886976279a21aadaa34523bc0b86af0f2ff276005d206cd31c1d26a745"
+  },
+  "Hybrid": {
+    "images": 626,
+    "detector_before": "aae8041752f503af51261ca51d7f6b8b03f9b6b05be2fda6ff20cdfded6bfccf",
+    "input_sha256": "77c6a3886976279a21aadaa34523bc0b86af0f2ff276005d206cd31c1d26a745"
+  }
+}

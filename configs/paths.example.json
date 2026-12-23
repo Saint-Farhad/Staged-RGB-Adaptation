@@ -1,0 +1,19 @@
+{
+  "_comment": "Copy to configs/paths.json or override via STAGED_RGB_* environment variables.",
+  "repo_root": ".",
+  "src_root": "src",
+  "manifests_root": "manifests",
+  "results_root": "results",
+  "checkpoints_root": "checkpoints",
+  "external_checkpoints_root": "./external_artifacts/checkpoints",
+  "datasets": {
+    "exdark_root": "./data/exdark",
+    "exdark_yaml": "./data/exdark/exdark.yaml",
+    "bdd100k_root": "./data/bdd100k"
+  },
+  "pretrained_weights": {
+    "yolov8m": "./weights/yolov8m.pt",
+    "yolo11m": "./weights/yolo11m.pt"
+  },
+  "output_root": "./outputs"
+}

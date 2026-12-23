@@ -1,0 +1,7 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "pillow": "13.0.0",
+  "pyyaml": "6.0.3",
+  "compute_mode": "CPU-only"
+}

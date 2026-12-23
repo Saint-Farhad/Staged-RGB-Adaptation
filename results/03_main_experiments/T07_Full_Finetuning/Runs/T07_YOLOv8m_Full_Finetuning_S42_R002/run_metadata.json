@@ -1,0 +1,14 @@
+{
+  "task_id": "T07",
+  "run_id": "T07_YOLOv8m_Full_Finetuning_S42_R002",
+  "account": "A",
+  "seed": 42,
+  "status": "PASS",
+  "protocol_version": "1.0.1",
+  "elapsed_seconds": 4387.821,
+  "timings": {
+    "dataset_integrity_and_preparation_seconds": 1406.284,
+    "official_training_seconds": 2946.97,
+    "fp32_validation_seconds": 31.888
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "split": "test",
+  "native_12_class_pr_policy": "Ultralytics native maximum-mean-F1 P/R is descriptive only, not a deployed threshold or model-selection criterion; AP remains primary",
+  "settings": {
+    "imgsz": 640,
+    "batch": 8,
+    "device": 0,
+    "quantize": null,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "agnostic_nms": false,
+    "plots": false,
+    "workers": 2
+  },
+  "seed": 42,
+  "final_evaluation_approved": true,
+  "shared_pr_confidence": 0.397,
+  "shared_pr_lock": {
+    "source": "T10_YOLOv8m_Validation_S42_R001/predictions.json",
+    "sha256": "19d517f5687e4adae945506471fb120e0361d131467e157473ba361f450bad25",
+    "images": 1237,
+    "reference": "Identity (Head-Only)",
+    "classes": [
+      0,
+      3,
+      4,
+      9,
+      10
+    ],
+    "grid": "0.001 to 1.000 inclusive, step 0.001; lowest threshold on exact tie",
+    "iou": 0.5,
+    "matching": "class-aware score-descending greedy one-to-one; max 300 detections per class/image; no crowd in ExDark",
+    "objective": "harmonic mean of macro precision and macro recall",
+    "confidence": 0.397,
+    "precision": 0.8767618165280876,
+    "recall": 0.7977186719767023,
+    "f1": 0.8353746451177791,
+    "positives": {
+      "0": 192,
+      "3": 131,
+      "4": 501,
+      "9": 169,
+      "10": 1200
+    }
+  },
+  "shared_pr_aggregation": "macro across five classes; score >= confidence; IoU 0.50; class-aware COCO matching; crowd ignored; zero predictions imply precision 0",
+  "shared_pr_iou": 0.5,
+  "shared_evaluator": "pycocotools 2.0.11, maxDets [1,10,300], class-aware, area all",
+  "dataset_sha256": "7bb5673b98fd561f371a835c220393fdd4d3d60c0a68265eeeb3e684c916d0fd",
+  "training": false
+}

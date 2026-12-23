@@ -1,0 +1,108 @@
+{
+  "run_id": "T02_Dataset_Manifest_S42_R005",
+  "dataset": "ExDark",
+  "splits": {
+    "train": {
+      "images": 4314,
+      "labels": 4314,
+      "expected": 4314,
+      "decoded_images": 4314,
+      "valid_boxes": 13803,
+      "empty_labels": 0
+    },
+    "val": {
+      "images": 1237,
+      "labels": 1237,
+      "expected": 1237,
+      "decoded_images": 1237,
+      "valid_boxes": 3971,
+      "empty_labels": 0
+    },
+    "test": {
+      "images": 626,
+      "labels": 626,
+      "expected": 626,
+      "decoded_images": null,
+      "valid_boxes": null,
+      "empty_labels": null
+    }
+  },
+  "class_names": [
+    "Bicycle",
+    "Boat",
+    "Bottle",
+    "Bus",
+    "Car",
+    "Cat",
+    "Chair",
+    "Cup",
+    "Dog",
+    "Motorbike",
+    "People",
+    "Table"
+  ],
+  "source_yaml": {
+    "nc": 12,
+    "names": [
+      "Bicycle",
+      "Boat",
+      "Bottle",
+      "Bus",
+      "Car",
+      "Cat",
+      "Chair",
+      "Cup",
+      "Dog",
+      "Motorbike",
+      "People",
+      "Table"
+    ],
+    "path": "/kaggle/working/exdark/ExDark",
+    "train": "images/train",
+    "val": "images/val",
+    "test": "images/test"
+  },
+  "original_annotations": {
+    "Bicycle": 652,
+    "Boat": 679,
+    "Bottle": 547,
+    "Bus": 527,
+    "Car": 638,
+    "Cat": 735,
+    "Chair": 648,
+    "Cup": 519,
+    "Dog": 801,
+    "Motorbike": 502,
+    "People": 609,
+    "Table": 505
+  },
+  "annotation_reconciliation": {
+    "original_annotation_files": 7362,
+    "original_unique_ids": 7362,
+    "prepared_images": 6177,
+    "prepared_unique_ids": 6177,
+    "original_files_minus_prepared_images": 1185,
+    "matched_ids": 6177,
+    "original_only_ids": 1185,
+    "prepared_only_ids": 0,
+    "original_ids_with_multiple_annotations": 0,
+    "interpretation": "Identifier association only; exclusion reasons are not inferred."
+  },
+  "total_files": 19717,
+  "hashed_files": 19717,
+  "total_bytes": 1028102999,
+  "structure_sha256": "42174d2aed6021881f147876754958781e2d91918033f4022d864ceb9c34a2eb",
+  "content_sha256": "7bb5673b98fd561f371a835c220393fdd4d3d60c0a68265eeeb3e684c916d0fd",
+  "full_content_sha256_including_yaml": "7795a0083bbc68c366d0c77861309ac8758a79e7771babac683f64150f1affca",
+  "portable_content_files": 19716,
+  "expected_content_sha256": "7bb5673b98fd561f371a835c220393fdd4d3d60c0a68265eeeb3e684c916d0fd",
+  "test_files_unchanged": 1252,
+  "test_content_sha256": "ff080243f7ea2c96b99106244eab1533484c65b3eded2824657d265e1a8a9970",
+  "copy_benchmark": {
+    "status": "PASS",
+    "elapsed_seconds": 27.198,
+    "bytes": 1028102999,
+    "method": "shutil.copytree; no reconstruction or hashing during copy"
+  },
+  "content_hash_definition": "SHA-256 of sorted UTF-8 JSON lines [relative POSIX path, size in bytes, file SHA-256], excluding exdark.yaml and .cache files."
+}

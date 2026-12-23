@@ -1,0 +1,9 @@
+{
+  "task_id": "T05",
+  "run_id": "T05_Core_Validation_S42_R001",
+  "account": "A",
+  "seed": 42,
+  "protocol_version": "1.0.1",
+  "status": "PASS",
+  "elapsed_seconds": 33.47
+}

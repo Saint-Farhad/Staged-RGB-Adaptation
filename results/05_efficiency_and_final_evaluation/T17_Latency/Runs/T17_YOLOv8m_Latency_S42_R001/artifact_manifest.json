@@ -1,0 +1,34 @@
+{
+  "checkpoint_manifest.json": {
+    "sha256": "9e60cd173e1b8eff7066b121da299535a109c68de7cbd5859148d1b322cb5aae",
+    "bytes": 521
+  },
+  "environment.json": {
+    "sha256": "46b7cf681fdb551bb5fbdf52628a9c21829899c0a591312168d815234b653e33",
+    "bytes": 201
+  },
+  "experiment_config.json": {
+    "sha256": "7e2d3af9c3d4a3117441a75aaf97d5169deb42716d9cc9d4a6748e6056871b23",
+    "bytes": 476
+  },
+  "input_manifest.json": {
+    "sha256": "935bbd1b9229c2541277cba69d125ac7485f12e42c0637aac94f081391fe06d8",
+    "bytes": 24003
+  },
+  "latency_samples.csv": {
+    "sha256": "5449783f0ccded1a6ef83c6bdc4b2c88784169c09c8dd3dca0729422293513cb",
+    "bytes": 42900
+  },
+  "latency_summary.csv": {
+    "sha256": "3b97148c41562e7aa7135c7ace06cb1b2c93fd733c3c83ed5e1a3d69c5c6229e",
+    "bytes": 409
+  },
+  "run_metadata.json": {
+    "sha256": "f3ab9045b1024ff0c782dbd80328f30f317cccbf0fcf0e36d6f30fdc412abe47",
+    "bytes": 180
+  },
+  "validation_report.json": {
+    "sha256": "8d3558057184c63e6128150c7101216f4a5b0964a45ac8a180a6451e5970c30a",
+    "bytes": 2064
+  }
+}

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Parameter-Efficient Low-Light Object Detection via Staged RGB Adaptation"
+message: "If you use this software or experimental artifacts, please cite the accompanying manuscript."
+type: software
+license: AGPL-3.0
+authors:
+  - family-names: "Shafiee"
+    given-names: "Farhad"
+    affiliation: "Department of Computer Engineering, Ma.C., Islamic Azad University, Mashhad, Iran"
+  - family-names: "Javadi"
+    given-names: "Heidar"
+    affiliation: "Department of Computer Engineering, Ma.C., Islamic Azad University, Mashhad, Iran"
+  - family-names: "Moattar"
+    given-names: "Mohammad Hossein"
+    affiliation: "Department of Computer Engineering, Ma.C., Islamic Azad University, Mashhad, Iran"
+keywords:
+  - low-light object detection
+  - RGB input adaptation
+  - detector preservation
+  - parameter-efficient learning
+  - spatial gating
+  - ExDark
+  - BDD100K

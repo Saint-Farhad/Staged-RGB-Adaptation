@@ -1,0 +1,78 @@
+{
+  "Full_predictions.json": {
+    "sha256": "0c1f7730a576350382e7c3cb479752aeb0cb2d44254a1f5b703fb83e38f0270c",
+    "bytes": 3856902
+  },
+  "Head_Continuation_predictions.json": {
+    "sha256": "1453b23a9e5145d6a0b9ab2ea8c54865411e8b34e14b27d235106a35deea472d",
+    "bytes": 4738146
+  },
+  "Head_Only_predictions.json": {
+    "sha256": "a174944f12f7fb9e743b6c7ecdd73a36dd71f65575f4ecc2a722c0050a191e76",
+    "bytes": 5747738
+  },
+  "Head_Only_shared_per_class.csv": {
+    "sha256": "ece86208200e96f627779f6da8935982fbeb3d1043a33b1fe8e0408176dce082",
+    "bytes": 502
+  },
+  "Head_Only_shared_predictions_coco.json": {
+    "sha256": "bf49e3105c7846d49595e96063e3d5eecb8390ec1edd1e7218343b28fa251d15",
+    "bytes": 8755728
+  },
+  "Hybrid_predictions.json": {
+    "sha256": "5622112f29f410e54cdff512e9b03f8062ae29156a017bc62897395cc38f2af6",
+    "bytes": 4965055
+  },
+  "Module_Only_predictions.json": {
+    "sha256": "e5d617a5c21bdb2a03b0add7fdf4ad4e8a2f6c4c934110a36c5cdb0985fc99c2",
+    "bytes": 5965920
+  },
+  "Module_Only_shared_per_class.csv": {
+    "sha256": "05b34dfec292ea2c6c9c33bb3354b00cbb18d3a06567b2a635fab4f744bd3974",
+    "bytes": 489
+  },
+  "Module_Only_shared_predictions_coco.json": {
+    "sha256": "6fbbc114c0b08ae99fea9c1eb67c9c48ffdefe6d318b3cecbf691add638f55a2",
+    "bytes": 9047475
+  },
+  "checkpoint_manifest.json": {
+    "sha256": "9932eb6584431278eb3e7b1aaec8755b6a874ea9b61823a184e379bb8821849b",
+    "bytes": 1304
+  },
+  "environment.json": {
+    "sha256": "46b7cf681fdb551bb5fbdf52628a9c21829899c0a591312168d815234b653e33",
+    "bytes": 201
+  },
+  "experiment_config.json": {
+    "sha256": "47435a056f887dd97b56ceaa6dd0589254ca530648e666c5b786b8aee8bc5aaf",
+    "bytes": 1700
+  },
+  "ground_truth.json": {
+    "sha256": "27c6edd396e5ba9efebcdff0c627d9aa9e60a2c8fb10e83d42ea9ab5f20b4e2a",
+    "bytes": 102900
+  },
+  "per_class_ap.csv": {
+    "sha256": "bbe8ed2207a04b79b0e7f8eafedfa4cc12ed35ca89ae78953f9718a32eff506a",
+    "bytes": 3410
+  },
+  "run_metadata.json": {
+    "sha256": "8fdb3d066dc1457ba94b689d6439c8e5eba13d4682493df8f7c63d726c23c796",
+    "bytes": 186
+  },
+  "shared_5_class_metrics.csv": {
+    "sha256": "7ba70a3ea80c69eb4d58b552e5e553dec8fd9f8a94a057e1dec51438899a2e55",
+    "bytes": 245
+  },
+  "shared_ground_truth_coco.json": {
+    "sha256": "30319f2a1c862c4d48b5b0791313d9482e4e0c7c01fc6795c63273c910605215",
+    "bytes": 333016
+  },
+  "test_metrics_12_classes.csv": {
+    "sha256": "8429cd82d5730bfb6a5cf800e0b0da571166326bdc6ba4ea5444b0473b66051a",
+    "bytes": 467
+  },
+  "validation_report.json": {
+    "sha256": "903e542149e3558ce17ec0ff92ccc28b27893e5b8f2c8c5e14f7514d62b52c49",
+    "bytes": 7096
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "environment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source_and_weight_integrity",
+      "pass": true,
+      "detail": {
+        "integration.py": "328f6f93b7d1513a85137314fa9722c77fbd772c144e3752f15fd6f72683e0f8",
+        "modules.py": "161bd2c344657b238e94ab5b215e51f73000eb7d4afbdac8e8639c937da307c7",
+        "yolov8m.pt": "6c25b0b63b1a433843f06d821a9ac1deb8d5805f74f0f38772c7308c5adc55a5"
+      }
+    },
+    {
+      "check": "dataset_class_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "core_mapping_contract",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source_nc",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source_class_semantics",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source_state_finite",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "integrated_model_type",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "target_nc",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "detection_scales",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "all_36_class_rows_exact",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "reference_source_unchanged",
+      "pass": true,
+      "detail": {
+        "tensor_count": 475,
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "changed_keys": []
+      }
+    },
+    {
+      "check": "all_shape_compatible_pretrained_tensors_exact",
+      "pass": true,
+      "detail": {
+        "shared_tensor_count": 469,
+        "changed_shared_keys": [],
+        "unmatched_target_keys": [],
+        "converted_keys": [
+          "model.22.cv3.0.2.bias",
+          "model.22.cv3.0.2.weight",
+          "model.22.cv3.1.2.bias",
+          "model.22.cv3.1.2.weight",
+          "model.22.cv3.2.2.bias",
+          "model.22.cv3.2.2.weight"
+        ]
+      }
+    },
+    {
+      "check": "no_unexplained_target_keys",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "compatible_nc_and_names",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "compatible_serialization_exact",
+      "pass": true,
+      "detail": {
+        "tensor_count": 475,
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "changed_keys": []
+      }
+    },
+    {
+      "check": "strict_compatible_load",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "compatible_strict_state_exact",
+      "pass": true,
+      "detail": {
+        "tensor_count": 475,
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "changed_keys": []
+      }
+    },
+    {
+      "check": "compatible_state_after_attachment",
+      "pass": true,
+      "detail": {
+        "tensor_count": 475,
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "changed_keys": []
+      }
+    },
+    {
+      "check": "compatible_head_metadata",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "pretrained_remapped_finite_forward",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "pretrained_remapped_state_after_forward",
+      "pass": true,
+      "detail": {
+        "tensor_count": 475,
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "changed_keys": []
+      }
+    },
+    {
+      "check": "compatible_finite_forward",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "compatible_state_after_forward",
+      "pass": true,
+      "detail": {
+        "tensor_count": 475,
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "changed_keys": []
+      }
+    }
+  ],
+  "compatible_checkpoint_kind": "synthetic_12_class_serialization_fixture",
+  "reference_source_unchanged": {
+    "tensor_count": 475,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "changed_keys": []
+  },
+  "pretrained_transfer": {
+    "shared_tensor_count": 469,
+    "changed_shared_keys": [],
+    "unmatched_target_keys": [],
+    "converted_keys": [
+      "model.22.cv3.0.2.bias",
+      "model.22.cv3.0.2.weight",
+      "model.22.cv3.1.2.bias",
+      "model.22.cv3.1.2.weight",
+      "model.22.cv3.2.2.bias",
+      "model.22.cv3.2.2.weight"
+    ]
+  },
+  "compatible_serialization_exact": {
+    "tensor_count": 475,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "changed_keys": []
+  },
+  "compatible_strict_state_exact": {
+    "tensor_count": 475,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "changed_keys": []
+  },
+  "compatible_state_after_attachment": {
+    "tensor_count": 475,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "changed_keys": []
+  },
+  "pretrained_remapped_state_after_forward": {
+    "tensor_count": 475,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "changed_keys": []
+  },
+  "compatible_state_after_forward": {
+    "tensor_count": 475,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "changed_keys": []
+  },
+  "compatible_loading_route": "strict detector state load followed by direct IntegratedLowLightModel attachment; LowLightTrainer.get_model is COCO-only",
+  "official_head_only_recheck_required": true
+}

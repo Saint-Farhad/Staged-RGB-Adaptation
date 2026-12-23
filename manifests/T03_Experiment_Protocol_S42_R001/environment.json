@@ -1,0 +1,14 @@
+{
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "ultralytics": "8.4.137",
+  "gpu": "Tesla T4",
+  "gpu_memory_bytes": 15636037632,
+  "numpy": "2.1.3",
+  "pandas": "2.3.3",
+  "cudnn": 92700,
+  "opencv": "4.14.0",
+  "torchvision": "0.26.0+cu130",
+  "albumentations": "2.0.8"
+}

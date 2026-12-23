@@ -1,0 +1,51 @@
+{
+  "task_id": "T01",
+  "experiment": "Project_Manifest",
+  "protocol_version": "1.0.0",
+  "notebook": "T01_Project_Manifest.ipynb",
+  "run_id": "T01_Project_Manifest_S42_R001",
+  "seed": 42,
+  "compute_mode": "CPU-only",
+  "account": "A",
+  "input_versions": {
+    "core-code": null,
+    "lowlight": null,
+    "detector-weights": null
+  },
+  "input_paths": {
+    "core": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/core-code/Core",
+    "dataset": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/lowlight/LowLight_Project/dataset",
+    "weight": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/detector-weights/detector-weights/yolov8m.pt"
+  },
+  "reference_core_sha256": {
+    "modules.py": "161bd2c344657b238e94ab5b215e51f73000eb7d4afbdac8e8639c937da307c7",
+    "integration.py": "e39e5afd8bb58edf2a0a9b5fcd63dffd11410b0e1156ae3cae314105286beeba"
+  },
+  "weight_provenance": {
+    "declared_origin": "Official Ultralytics GitHub release (researcher-reported)",
+    "release": null,
+    "source_url": null,
+    "reference_sha256": null,
+    "reference_evidence": null
+  },
+  "expected_splits": {
+    "train": 4331,
+    "val": 1237,
+    "test": 626
+  },
+  "expected_annotations": {
+    "Bicycle": 652,
+    "Boat": 679,
+    "Bottle": 547,
+    "Bus": 527,
+    "Car": 638,
+    "Cat": 735,
+    "Chair": 648,
+    "Cup": 519,
+    "Dog": 801,
+    "Motorbike": 502,
+    "People": 609,
+    "Table": 505
+  },
+  "pinned_ultralytics": "8.4.137"
+}

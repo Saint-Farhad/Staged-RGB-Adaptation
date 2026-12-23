@@ -1,0 +1,60 @@
+# Local configuration & generated outputs
+configs/paths.json
+outputs/
+
+# Local datasets & raw media
+data/
+ExDark/
+bdd100k/
+*.jpg
+*.jpeg
+*.webp
+
+# Withheld third-party imagery & raw dataset annotations
+assets/Figure_9_Qualitative.png
+*gate_samples.png
+ground_truth.json
+*ground_truth_coco*.json
+
+# Exclude all model checkpoint formats by default
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.weights
+*.bin
+weights/
+external_artifacts/
+releases/
+checkpoints/external/
+
+# Explicit exceptions for approved AGPL-3.0 lightweight module checkpoints
+!checkpoints/
+!checkpoints/module_only/
+!checkpoints/module_only/*.pt
+
+# Raw caches
+*.cache
+
+# Credentials, secrets & environment files
+.env
+.env.*
+kaggle.json
+*token*
+*secret*
+*.key
+*.pem
+
+# Python, Jupyter & OS artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.zip

@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "checks": {
+    "environment": {
+      "pass": true,
+      "details": null
+    },
+    "core_integration.py": {
+      "pass": true,
+      "details": null
+    },
+    "core_modules.py": {
+      "pass": true,
+      "details": null
+    },
+    "file_T07_YOLOv8m_Head_Only_S42_R002": {
+      "pass": true,
+      "details": "912a3609b08494134ff8f60e18ca2c5bc0b77b9caa3539eb4a3481fd86040d4e"
+    },
+    "state_T07_YOLOv8m_Head_Only_S42_R002": {
+      "pass": true,
+      "details": null
+    },
+    "classes_T07_YOLOv8m_Head_Only_S42_R002": {
+      "pass": true,
+      "details": null
+    },
+    "Head_Only_unchanged": {
+      "pass": true,
+      "details": null
+    },
+    "Head_Only_complexity": {
+      "pass": true,
+      "details": null
+    },
+    "file_T09_YOLOv8m_Module_Only_S42_R003": {
+      "pass": true,
+      "details": "7493a66f54659827bb4dbb6ccd9360d9b9bb16355c8ce73b0f99f6b6efb9eef1"
+    },
+    "lineage_T09_YOLOv8m_Module_Only_S42_R003": {
+      "pass": true,
+      "details": null
+    },
+    "format_T09_YOLOv8m_Module_Only_S42_R003": {
+      "pass": true,
+      "details": null
+    },
+    "module_state_T09_YOLOv8m_Module_Only_S42_R003": {
+      "pass": true,
+      "details": null
+    },
+    "Module_Only_unchanged": {
+      "pass": true,
+      "details": null
+    },
+    "Module_Only_complexity": {
+      "pass": true,
+      "details": null
+    },
+    "Correction_Only_unchanged": {
+      "pass": true,
+      "details": null
+    },
+    "Correction_Only_complexity": {
+      "pass": true,
+      "details": null
+    },
+    "parameter_and_MAC_additivity": {
+      "pass": true,
+      "details": null
+    },
+    "unchanged_file_T07_YOLOv8m_Head_Only_S42_R002": {
+      "pass": true,
+      "details": null
+    },
+    "unchanged_file_T09_YOLOv8m_Module_Only_S42_R003": {
+      "pass": true,
+      "details": null
+    }
+  }
+}

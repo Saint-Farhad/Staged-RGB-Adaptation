@@ -1,0 +1,42 @@
+{
+  "mapping": [
+    {
+      "bdd": "bike",
+      "exdark_id": 0,
+      "shared_id": 0,
+      "coco_id": 1,
+      "name": "Bicycle"
+    },
+    {
+      "bdd": "bus",
+      "exdark_id": 3,
+      "shared_id": 1,
+      "coco_id": 2,
+      "name": "Bus"
+    },
+    {
+      "bdd": "car",
+      "exdark_id": 4,
+      "shared_id": 2,
+      "coco_id": 3,
+      "name": "Car"
+    },
+    {
+      "bdd": "motor",
+      "exdark_id": 9,
+      "shared_id": 3,
+      "coco_id": 4,
+      "name": "Motorbike"
+    },
+    {
+      "bdd": "person",
+      "exdark_id": 10,
+      "shared_id": 4,
+      "coco_id": 5,
+      "name": "People"
+    }
+  ],
+  "rider": "People ignore region only; COCO iscrowd=1, detection-area overlap; not positive GT",
+  "other_categories": "not GT for shared AP; shared predictions on other objects count as FP unless matched to eligible GT or ignore",
+  "yolo_labels": "positive-only convenience export; not sufficient for official ignore-aware evaluation"
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "T16",
+  "run_id": "T16_YOLOv8m_Module_Only_S123_R001",
+  "account": "A",
+  "seed": 123,
+  "status": "PASS",
+  "protocol_version": "1.0.2",
+  "parent_run": "T16_YOLOv8m_Head_Only_S123_R001",
+  "elapsed_seconds": 7668.66
+}

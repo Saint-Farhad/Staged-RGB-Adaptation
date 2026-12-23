@@ -1,0 +1,4 @@
+scope,total_parameters,detector_parameters,correction_parameters,trainable_parameters_inference,formal_trainable_parameters,conv_MACs,conv_FLOPs_2_per_MAC,profiler_supported_FLOPs,baseline_allocated_bytes,peak_allocated_bytes,incremental_allocated_bytes,baseline_reserved_bytes,peak_reserved_bytes
+Head_Only,25863268,25863268,0,0,3782628,39358694400,78717388800,78723830400,109664256,178477056,68812800,119537664,207618048
+Module_Only,25868374,25863268,5106,0,5106,41009382400,82018764800,82069443212,109698048,347921408,238223360,119537664,379584512
+Correction_Only,5106,0,5106,0,5106,1650688000,3301376000,3345612812,4948992,243172352,238223360,23068672,257949696

@@ -1,0 +1,218 @@
+{
+  "run_id": "T02_Dataset_Manifest_S42_R005",
+  "local_status": "PASS",
+  "checks": [
+    {
+      "check": "required_paths",
+      "status": "PASS",
+      "detail": 21
+    },
+    {
+      "check": "all_files_hashed",
+      "status": "PASS",
+      "detail": 19717
+    },
+    {
+      "check": "final_content_hash_match",
+      "status": "PASS",
+      "detail": "7bb5673b98fd561f371a835c220393fdd4d3d60c0a68265eeeb3e684c916d0fd"
+    },
+    {
+      "check": "expected_content_file_count",
+      "status": "PASS",
+      "detail": 19717
+    },
+    {
+      "check": "test_byte_preservation",
+      "status": "PASS",
+      "detail": {
+        "files": 1252,
+        "sha256": "ff080243f7ea2c96b99106244eab1533484c65b3eded2824657d265e1a8a9970"
+      }
+    },
+    {
+      "check": "yaml_class_and_split_mapping",
+      "status": "PASS",
+      "detail": {
+        "nc": 12,
+        "names": [
+          "Bicycle",
+          "Boat",
+          "Bottle",
+          "Bus",
+          "Car",
+          "Cat",
+          "Chair",
+          "Cup",
+          "Dog",
+          "Motorbike",
+          "People",
+          "Table"
+        ],
+        "path": "/kaggle/working/exdark/ExDark",
+        "train": "images/train",
+        "val": "images/val",
+        "test": "images/test"
+      }
+    },
+    {
+      "check": "train_expected_counts",
+      "status": "PASS",
+      "detail": {
+        "images": 4314,
+        "labels": 4314,
+        "expected": 4314
+      }
+    },
+    {
+      "check": "train_image_label_pairing",
+      "status": "PASS",
+      "detail": 4314
+    },
+    {
+      "check": "train_image_and_label_integrity",
+      "status": "PASS",
+      "detail": {
+        "decoded": 4314,
+        "valid_boxes": 13803,
+        "empty_labels": 0
+      }
+    },
+    {
+      "check": "val_expected_counts",
+      "status": "PASS",
+      "detail": {
+        "images": 1237,
+        "labels": 1237,
+        "expected": 1237
+      }
+    },
+    {
+      "check": "val_image_label_pairing",
+      "status": "PASS",
+      "detail": 1237
+    },
+    {
+      "check": "val_image_and_label_integrity",
+      "status": "PASS",
+      "detail": {
+        "decoded": 1237,
+        "valid_boxes": 3971,
+        "empty_labels": 0
+      }
+    },
+    {
+      "check": "test_expected_counts",
+      "status": "PASS",
+      "detail": {
+        "images": 626,
+        "labels": 626,
+        "expected": 626
+      }
+    },
+    {
+      "check": "test_image_label_pairing",
+      "status": "PASS",
+      "detail": 626
+    },
+    {
+      "check": "no_cross_split_overlap",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "no_within_train_duplicates",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "annotation_count:Bicycle",
+      "status": "PASS",
+      "detail": 652
+    },
+    {
+      "check": "annotation_count:Boat",
+      "status": "PASS",
+      "detail": 679
+    },
+    {
+      "check": "annotation_count:Bottle",
+      "status": "PASS",
+      "detail": 547
+    },
+    {
+      "check": "annotation_count:Bus",
+      "status": "PASS",
+      "detail": 527
+    },
+    {
+      "check": "annotation_count:Car",
+      "status": "PASS",
+      "detail": 638
+    },
+    {
+      "check": "annotation_count:Cat",
+      "status": "PASS",
+      "detail": 735
+    },
+    {
+      "check": "annotation_count:Chair",
+      "status": "PASS",
+      "detail": 648
+    },
+    {
+      "check": "annotation_count:Cup",
+      "status": "PASS",
+      "detail": 519
+    },
+    {
+      "check": "annotation_count:Dog",
+      "status": "PASS",
+      "detail": 801
+    },
+    {
+      "check": "annotation_count:Motorbike",
+      "status": "PASS",
+      "detail": 502
+    },
+    {
+      "check": "annotation_count:People",
+      "status": "PASS",
+      "detail": 609
+    },
+    {
+      "check": "annotation_count:Table",
+      "status": "PASS",
+      "detail": 505
+    },
+    {
+      "check": "annotation_reconciliation",
+      "status": "PASS",
+      "detail": {
+        "original_annotation_files": 7362,
+        "original_unique_ids": 7362,
+        "prepared_images": 6177,
+        "prepared_unique_ids": 6177,
+        "original_files_minus_prepared_images": 1185,
+        "matched_ids": 6177,
+        "original_only_ids": 1185,
+        "prepared_only_ids": 0,
+        "original_ids_with_multiple_annotations": 0,
+        "interpretation": "Identifier association only; exclusion reasons are not inferred."
+      }
+    }
+  ],
+  "checks_passed": 29,
+  "checks_failed": 0,
+  "errors": 0,
+  "review_items": 0,
+  "cross_account_comparison": "pending_external_comparison",
+  "historical_test_exposure": "unknown",
+  "test_policy": "File inventory, naming, pairing, byte hashes and overlap only.",
+  "limitations": [
+    "Exact encoded-byte hashes and identifier overlap do not detect all near-duplicates.",
+    "Original identifier matching does not establish historical exclusion reasons.",
+    "Test images and YOLO labels are not decoded or parsed.",
+    "No model training, predictions or performance evaluation are performed."
+  ]
+}

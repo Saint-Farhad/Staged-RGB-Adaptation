@@ -1,0 +1,11 @@
+{
+  "task_id": "T12",
+  "variant": "Detection-Only",
+  "run_id": "T12_YOLOv8m_Loss_Ablation_Detection_Only_S42_R001",
+  "account": "D",
+  "seed": 42,
+  "status": "PASS",
+  "protocol_version": "1.0.2",
+  "parent_run": "T07_YOLOv8m_Head_Only_S42_R002",
+  "elapsed_seconds": 22252.334
+}

@@ -1,0 +1,32 @@
+task,experiment_id,detector,mode,variant,seed,initialization,control,hypothesis,train,epochs,lr,selection,split,budget_gpu_hours,patience
+T07,T07_YOLOv8m_Full_S42,YOLOv8m,Full,,42,official yolov8m.pt,Head-Only,Full adaptation reference,True,40,0.0001,val mAP50-95,train/val,6.0,10
+T07,T07_YOLOv8m_Head-Only_S42,YOLOv8m,Head-Only,,42,official yolov8m.pt,Full,Head adaptation reference,True,40,head pilot,val mAP50-95,train/val,6.0,10
+T08,T08_YOLOv8m_Identity_S42,YOLOv8m,Identity,,42,T07 Head-Only + identity module,T07 Head-Only,Identity equivalence,False,0,none,none,val,0.5,0
+T09,T09_YOLOv8m_Module-Only_S42,YOLOv8m,Module-Only,,42,T07 Head-Only + identity module,T07 Head-Only,Module contribution with frozen detector,True,40,module pilot,val mAP50-95,train/val,6.0,10
+T11,T11_YOLOv8m_Module-Ablation_Gate_S42,YOLOv8m,Module-Ablation,Gate,42,T07 Head-Only + identity module,T09 Module-Only,Isolate Gate,True,40,module locked,val mAP50-95,train/val,6.0,10
+T11,T11_YOLOv8m_Module-Ablation_Context_S42,YOLOv8m,Module-Ablation,Context,42,T07 Head-Only + identity module,T09 Module-Only,Isolate Context,True,40,module locked,val mAP50-95,train/val,6.0,10
+T11,T11_YOLOv8m_Module-Ablation_Detail_S42,YOLOv8m,Module-Ablation,Detail,42,T07 Head-Only + identity module,T09 Module-Only,Isolate Detail,True,40,module locked,val mAP50-95,train/val,6.0,10
+T12,T12_YOLOv8m_Loss-Ablation_Detection-Only_S42,YOLOv8m,Loss-Ablation,Detection-Only,42,T07 Head-Only + identity module,T09 Module-Only,Isolate Detection-Only,True,40,module locked,val mAP50-95,train/val,6.0,10
+T12,T12_YOLOv8m_Loss-Ablation_Structure-Off_S42,YOLOv8m,Loss-Ablation,Structure-Off,42,T07 Head-Only + identity module,T09 Module-Only,Isolate Structure-Off,True,40,module locked,val mAP50-95,train/val,6.0,10
+T12,T12_YOLOv8m_Loss-Ablation_Bright-Protection-Off_S42,YOLOv8m,Loss-Ablation,Bright-Protection-Off,42,T07 Head-Only + identity module,T09 Module-Only,Isolate Bright-Protection-Off,True,40,module locked,val mAP50-95,train/val,6.0,10
+T13,T13_YOLOv8m_Head-Continuation_S42,YOLOv8m,Head-Continuation,,42,T07 Head-Only + identity module,T14 Hybrid,Matched further head adaptation,True,40,head locked,val mAP50-95,train/val,6.0,0
+T14,T14_YOLOv8m_Hybrid_S42,YOLOv8m,Hybrid,,42,T07 Head-Only + identity module,T13 Head-Continuation,Joint head/module adaptation,True,40,head/module locked,val mAP50-95,train/val,6.0,0
+T15-A,T15-A_YOLO11m_Head-Only_S42,YOLO11m,Head-Only,,42,official yolo11m.pt,YOLO11m Head-Only,Detector transferability,True,40,head locked,val mAP50-95,train/val,6.0,10
+T15-A,T15-A_YOLO11m_Identity_S42,YOLO11m,Identity,,42,YOLO11m Head-Only + identity module,YOLO11m Head-Only,Detector transferability,False,0,none,none,val,0.5,0
+T15-A,T15-A_YOLO11m_Direct-Transfer_S42,YOLO11m,Direct-Transfer,,42,YOLO11m Head-Only + T09 module,YOLO11m Head-Only,Detector transferability,False,0,none,none,val,0.5,0
+T15-A,T15-A_YOLO11m_Module-Only_S42,YOLO11m,Module-Only,,42,YOLO11m Head-Only + identity module,YOLO11m Head-Only,Detector transferability,True,40,module locked,val mAP50-95,train/val,6.0,10
+T16,T16_YOLOv8m_Head-Only_S123,YOLOv8m,Head-Only,,123,official yolov8m.pt,paired Module-Only,Training variability,True,40,head locked,val mAP50-95,train/val,6.0,10
+T16,T16_YOLOv8m_Module-Only_S123,YOLOv8m,Module-Only,,123,Head-Only S123 + identity module,Head-Only S123,Paired module contribution,True,40,module locked,val mAP50-95,train/val,6.0,10
+T16,T16_YOLOv8m_Head-Only_S2026,YOLOv8m,Head-Only,,2026,official yolov8m.pt,paired Module-Only,Training variability,True,40,head locked,val mAP50-95,train/val,6.0,10
+T16,T16_YOLOv8m_Module-Only_S2026,YOLOv8m,Module-Only,,2026,Head-Only S2026 + identity module,Head-Only S2026,Paired module contribution,True,40,module locked,val mAP50-95,train/val,6.0,10
+T17,T17_YOLOv8m_Latency_Head-Only_S42,YOLOv8m,Latency,Head-Only,42,locked official Head-Only,paired control,Measure inference cost,False,0,none,none,val,0.5,0
+T17,T17_YOLOv8m_Latency_Module-Only_S42,YOLOv8m,Latency,Module-Only,42,locked official Module-Only,paired control,Measure inference cost,False,0,none,none,val,0.5,0
+T18,T18_YOLOv8m_Complexity_Head-Only_S42,YOLOv8m,Complexity,Head-Only,42,locked official Head-Only,paired control,Measure inference cost,False,0,none,none,synthetic input,0.5,0
+T18,T18_YOLOv8m_Complexity_Module-Only_S42,YOLOv8m,Complexity,Module-Only,42,locked official Module-Only,paired control,Measure inference cost,False,0,none,none,synthetic input,0.5,0
+T21-A,T21-A_YOLOv8m_Full_S42,YOLOv8m,Full,,42,locked official Full,prespecified controls,In-domain held-out evaluation,False,0,none,locked validation checkpoint,test,0.5,0
+T21-A,T21-A_YOLOv8m_Head-Only_S42,YOLOv8m,Head-Only,,42,locked official Head-Only,prespecified controls,In-domain held-out evaluation,False,0,none,locked validation checkpoint,test,0.5,0
+T21-A,T21-A_YOLOv8m_Module-Only_S42,YOLOv8m,Module-Only,,42,locked official Module-Only,prespecified controls,In-domain held-out evaluation,False,0,none,locked validation checkpoint,test,0.5,0
+T21-A,T21-A_YOLOv8m_Head-Continuation_S42,YOLOv8m,Head-Continuation,,42,locked official Head-Continuation,prespecified controls,In-domain held-out evaluation,False,0,none,locked validation checkpoint,test,0.5,0
+T21-A,T21-A_YOLOv8m_Hybrid_S42,YOLOv8m,Hybrid,,42,locked official Hybrid,prespecified controls,In-domain held-out evaluation,False,0,none,locked validation checkpoint,test,0.5,0
+T21-B,T21-B_YOLOv8m_Head-Only_S42,YOLOv8m,Head-Only,,42,locked official Head-Only,paired control,Zero-target-training transfer,False,0,none,locked validation checkpoint,BDD100K Night,0.5,0
+T21-B,T21-B_YOLOv8m_Module-Only_S42,YOLOv8m,Module-Only,,42,locked official Module-Only,paired control,Zero-target-training transfer,False,0,none,locked validation checkpoint,BDD100K Night,0.5,0

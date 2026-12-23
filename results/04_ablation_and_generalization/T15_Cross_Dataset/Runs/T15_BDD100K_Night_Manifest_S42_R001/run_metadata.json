@@ -1,0 +1,10 @@
+{
+  "task_id": "T15",
+  "experiment": "BDD100K_Night_Manifest",
+  "run_id": "T15_BDD100K_Night_Manifest_S42_R001",
+  "account": "D",
+  "seed": 42,
+  "status": "PASS",
+  "protocol_version": "1.0.2",
+  "elapsed_seconds": 1927.121
+}

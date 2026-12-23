@@ -1,0 +1,26 @@
+{
+  "variant": {
+    "gate_mean": 0.5547589352753438,
+    "gate_min": 0.4903061740226869,
+    "gate_max": 0.5765649364567035,
+    "mean_absolute_rgb_change": 0.023635771501246197,
+    "input_rgb_mean": 0.1735115451896345,
+    "output_rgb_mean": 0.19480112688909546
+  },
+  "full_module_reference": {
+    "gate_mean": 0.4283428207798744,
+    "gate_min": 0.06375324790702534,
+    "gate_max": 0.4734879024296686,
+    "mean_absolute_rgb_change": 0.05487870678408019,
+    "input_rgb_mean": 0.1735115451896345,
+    "output_rgb_mean": 0.22837760740335467
+  },
+  "difference": {
+    "gate_mean": 0.1264161144954694,
+    "gate_min": 0.42655292611566153,
+    "gate_max": 0.10307703402703489,
+    "mean_absolute_rgb_change": -0.031242935282833992,
+    "input_rgb_mean": 0.0,
+    "output_rgb_mean": -0.03357648051425921
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "task_id": "T13",
+  "run_id": "T13_YOLOv8m_Head_Continuation_S42_R001",
+  "account": "A",
+  "seed": 42,
+  "status": "PASS",
+  "protocol_version": "1.0.1",
+  "elapsed_seconds": 3952.009,
+  "timings": {
+    "dataset_integrity_and_preparation_seconds": 738.341,
+    "official_training_seconds": 3176.007,
+    "fp32_validation_seconds": 34.081
+  }
+}

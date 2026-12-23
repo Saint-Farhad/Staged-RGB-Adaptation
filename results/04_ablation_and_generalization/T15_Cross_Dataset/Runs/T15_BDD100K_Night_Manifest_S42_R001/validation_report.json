@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "checks": {
+    "input_paths": {
+      "pass": true,
+      "details": null
+    },
+    "validation_inventory": {
+      "pass": true,
+      "details": null
+    },
+    "timeofday_distribution": {
+      "pass": true,
+      "details": {
+        "daytime": 5258,
+        "night": 3929,
+        "dawn/dusk": 778,
+        "undefined": 35
+      }
+    },
+    "night_category_inventory": {
+      "pass": true,
+      "details": {
+        "car": 35927,
+        "traffic sign": 12841,
+        "traffic light": 11873,
+        "person": 2843,
+        "motor": 96,
+        "bus": 302,
+        "truck": 747,
+        "bike": 191,
+        "rider": 125,
+        "train": 6
+      }
+    },
+    "night_inventory": {
+      "pass": true,
+      "details": null
+    },
+    "all_night_images_and_boxes_valid": {
+      "pass": true,
+      "details": null
+    },
+    "shared_counts": {
+      "pass": true,
+      "details": {
+        "shared": 39359,
+        "ignored": 125
+      }
+    },
+    "unique_target_bytes": {
+      "pass": true,
+      "details": null
+    },
+    "exdark_identity": {
+      "pass": true,
+      "details": "7bb5673b98fd561f371a835c220393fdd4d3d60c0a68265eeeb3e684c916d0fd"
+    },
+    "no_exact_overlap": {
+      "pass": true,
+      "details": 0
+    },
+    "no_unresolved_near_overlap": {
+      "pass": true,
+      "details": 0
+    },
+    "class_remap": {
+      "pass": true,
+      "details": null
+    },
+    "synthetic_evaluator": {
+      "pass": true,
+      "details": {
+        "tp": 0.9999999999999998,
+        "ignore": 0.9999999999999998,
+        "fp_empty_image": 0.5,
+        "other_class": 0.9999999999999998
+      }
+    }
+  }
+}

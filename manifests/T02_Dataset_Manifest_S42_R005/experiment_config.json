@@ -1,0 +1,50 @@
+{
+  "task_id": "T02",
+  "run_id": "T02_Dataset_Manifest_S42_R005",
+  "account": "A",
+  "protocol_version": "1.0.1",
+  "notebook": "T02_Dataset_Manifest.ipynb",
+  "seed": 42,
+  "dataset_path": "/kaggle/input/datasets/<KAGGLE_ACCOUNT>/exdark/exdark",
+  "expected_splits": {
+    "train": 4314,
+    "val": 1237,
+    "test": 626
+  },
+  "expected_annotations": {
+    "Bicycle": 652,
+    "Boat": 679,
+    "Bottle": 547,
+    "Bus": 527,
+    "Car": 638,
+    "Cat": 735,
+    "Chair": 648,
+    "Cup": 519,
+    "Dog": 801,
+    "Motorbike": 502,
+    "People": 609,
+    "Table": 505
+  },
+  "class_names": [
+    "Bicycle",
+    "Boat",
+    "Bottle",
+    "Bus",
+    "Car",
+    "Cat",
+    "Chair",
+    "Cup",
+    "Dog",
+    "Motorbike",
+    "People",
+    "Table"
+  ],
+  "box_boundary_tolerance": 1e-05,
+  "working_dataset_path": "/kaggle/working/exdark",
+  "expected_final_content_sha256": "7bb5673b98fd561f371a835c220393fdd4d3d60c0a68265eeeb3e684c916d0fd",
+  "expected_test_content_sha256": "ff080243f7ea2c96b99106244eab1533484c65b3eded2824657d265e1a8a9970",
+  "benchmark_copy": true,
+  "test_policy": "File inventory, naming, pairing, byte hashes and overlap only.",
+  "historical_test_exposure": "unknown",
+  "historical_test_note": ""
+}

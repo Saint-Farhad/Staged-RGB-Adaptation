@@ -1,0 +1,38 @@
+{
+  "args.yaml": {
+    "sha256": "bd1b1ccb0534be3c01404a470a474f83ef56eaca0eb36c0837e3238be90b8653",
+    "bytes": 1826
+  },
+  "best.pt": {
+    "sha256": "7493a66f54659827bb4dbb6ccd9360d9b9bb16355c8ce73b0f99f6b6efb9eef1",
+    "bytes": 30987
+  },
+  "environment.json": {
+    "sha256": "fdaf2baffbc30eb4fc08c22ced52ca563964b7d05444c129e459f8996067d236",
+    "bytes": 263
+  },
+  "experiment_config.json": {
+    "sha256": "45ec9f1b9a0d0d419bb79f820cf3fb2629d0787d69aa97bd06dd7f8fb6044ccc",
+    "bytes": 2689
+  },
+  "per_class_ap.csv": {
+    "sha256": "eafe84c039ca2e32d2d559cdcba74cafb7e142554dc43e977bb3de1adc1847d7",
+    "bytes": 577
+  },
+  "results.csv": {
+    "sha256": "2fd9594b11cb33467ca21684e010f378e419dcc3bd40f9f4249283c48b49e78c",
+    "bytes": 3186
+  },
+  "run_metadata.json": {
+    "sha256": "84a8b63bc5c8e02964bb180772f8f6930cfba940e2afa5cdb32946bc93731716",
+    "bytes": 236
+  },
+  "validation_metrics.json": {
+    "sha256": "9e2cd15393897bcd911c4c34f890a779ed3f0485311640e90d7839825ca21c48",
+    "bytes": 507
+  },
+  "validation_report.json": {
+    "sha256": "28b498aeca0f74f0f6119b4e2c15d0996e7eaa928c70e059c69dcf781ddfb630",
+    "bytes": 13840
+  }
+}

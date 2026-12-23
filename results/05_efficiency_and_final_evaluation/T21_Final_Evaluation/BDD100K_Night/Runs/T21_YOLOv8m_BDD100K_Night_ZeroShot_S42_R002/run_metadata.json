@@ -1,0 +1,9 @@
+{
+  "task_id": "T21-B",
+  "run_id": "T21_YOLOv8m_BDD100K_Night_ZeroShot_S42_R002",
+  "account": "D",
+  "seed": 42,
+  "protocol_version": "1.0.2",
+  "status": "PASS",
+  "elapsed_seconds": 747.247
+}

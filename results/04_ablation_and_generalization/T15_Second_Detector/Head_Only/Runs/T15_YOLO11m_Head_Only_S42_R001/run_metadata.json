@@ -1,0 +1,14 @@
+{
+  "task_id": "T15",
+  "run_id": "T15_YOLO11m_Head_Only_S42_R001",
+  "account": "C",
+  "seed": 42,
+  "status": "PASS",
+  "protocol_version": "1.0.2",
+  "elapsed_seconds": 2970.675,
+  "timings": {
+    "dataset_integrity_and_preparation_seconds": 1588.339,
+    "official_training_seconds": 1343.295,
+    "fp32_validation_seconds": 34.816
+  }
+}
