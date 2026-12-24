@@ -192,6 +192,7 @@ Staged-RGB-Adaptation/
 - **Dataset Preparation:** Raw datasets, derived BDD100K annotations, and raw ExDark Test bounding-box JSONs (`ground_truth.json`, `shared_ground_truth_coco.json`) are intentionally withheld. Follow [`docs/DATASET_RECONSTRUCTION.md`](docs/DATASET_RECONSTRUCTION.md) to download ExDark (`6,177` images, `content_sha256: 7bb5673b...`) and BDD100K `100k/val` (`3,929` night images) from their upstream providers.
 - **Checkpoint Dependencies:** The 10 lightweight `Module_Only` checkpoints in `checkpoints/module_only/` are released under GNU AGPL-3.0 and require their exact parent `Head_Only` detector checkpoints (listed in [`manifests/CHECKPOINT_DEPENDENCY_MANIFEST.csv`](manifests/CHECKPOINT_DEPENDENCY_MANIFEST.csv)). The 7 large detector/hybrid checkpoints (`14.49–99.03 MiB`) and 8 raw prediction dumps (`>20 MiB`) are excluded from Git; see [`docs/CHECKPOINTS_AND_EXTERNAL_ARTIFACTS.md`](docs/CHECKPOINTS_AND_EXTERNAL_ARTIFACTS.md).
 - **Reproducibility Status:** See [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) for the exact distinction between statically verified artifacts, documented workflows, and withheld/externally dependent artifacts.
+- **Quick Inspection:** For static code and weight inspection without full dataset reconstruction, review `src/core/modules.py`, `src/core/integration.py`, and the lightweight state dictionaries under `checkpoints/module_only/`.
 
 ---
 
